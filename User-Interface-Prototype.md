@@ -1,4 +1,3 @@
-#User Interface Prototype
 ###Login
 ![Login Screen](http://i.imgur.com/4ErjQXG.png)
 ###User's Feed
