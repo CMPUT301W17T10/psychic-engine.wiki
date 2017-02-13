@@ -19,6 +19,7 @@ The mood view contains information about a single mood.  Each mood has a distinc
 * the social setting surrounding the mood (represented by an icon),
 * the trigger for the mood (a 20 character or 3 word line), and
 * an image associated with the mood.
+Swiping left changes the view to a previous mood of the same person and swiping right changes the view to a more recent mood.
 
 ###Users Profile
 ###Create Mood
