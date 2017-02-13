@@ -12,6 +12,14 @@ User is presented with this view when they log in.  This view represents the act
 
 ###Followings Profile
 ###Mood View
+
+The mood view contains information about a single mood.  Each mood has a distinct color theme and emoticon associated with it.  This view includes information about:
+* the username of the creator of the mood,
+* the date the mood was created,
+* the social setting surrounding the mood (represented by an icon),
+* the trigger for the mood (a 20 character or 3 word line), and
+* an image associated with the mood.
+
 ###Users Profile
 ###Create Mood
 ###Edit Mood
