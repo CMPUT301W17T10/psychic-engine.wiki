@@ -1,6 +1,6 @@
 #User Interface Prototype
 ###Login
-![Login screen](http://imgur.com/a/PNjhG)
+![Login Screen](http://i.imgur.com/4ErjQXG.png)
 ###User's Feed
 ###Following's Profile
 ###Mood View
