@@ -21,7 +21,7 @@ The mood view contains information about a single mood.  Each mood has a distinc
 * the trigger for the mood (a 20 character or 3 word line), and
 * an image associated with the mood.
 
-Swiping left changes the view to a [previous mood](#previous-mood), belonging to the same person, and swiping right changes the view to the [next mood](#next-mood), that is more recent.
+Swiping left changes the view to a [previous mood](#previous-mood), belonging to the same person, and swiping right changes the view to the [next mood](#next-mood), that is more recent.  Tapping on the username changes the view to the [followings profile](#followings-profile).
 
 ####Previous Mood
 ####Next Mood
