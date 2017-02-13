@@ -18,8 +18,9 @@ The mood view contains information about a single mood.  Each mood has a distinc
 * the username of the creator of the mood,
 * the date the mood was created,
 * the social setting surrounding the mood (represented by an icon),
-* the trigger for the mood (a 20 character or 3 word line), and
-* an image associated with the mood.
+* the trigger for the mood (a 20 character or 3 word line), 
+* an image associated with the mood, and
+* the location where the mood was perceived.
 
 Swiping left changes the view to a [previous mood](#previous-mood), belonging to the same person, and swiping right changes the view to the [next mood](#next-mood), that is more recent.  Tapping on the username changes the view to the [followings profile](#followings-profile).
 
