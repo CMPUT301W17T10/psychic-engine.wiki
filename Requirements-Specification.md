@@ -42,3 +42,23 @@ As a participant, I want to express the reason why for a mood event using a brie
 | Includes |
 | Extends |
 | Related Artifacts |
+
+US 02.02.01
+As a participant, I want to express the reason why for a mood event using a photograph. <br>
+--> User Case # here <br>
+
+|Category| Description |
+| :------------- |:-------------:|
+| Name      | Expressing reason for a mood event using a photograph
+| Participating Actors| Participant
+| Goals | To describe mood event using a photograph
+| Triggers | Navigating to browse and selecting a photograph
+| Pre-Condition | Have navigated to a page where you are customizing and creating your mood. Must have a photograph saved on phone. Photograph must not be larger than 65536 bytes
+| Post-Condition | Photograph is valid and ready to be set as photographic mood
+| Basic Flow |
+| Alternate Flow |
+| Exceptions |
+| Qualities |
+| Includes |
+| Extends |
+| Related Artifacts |
