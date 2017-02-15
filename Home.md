@@ -2,7 +2,7 @@ Welcome to the psychic-engine wiki!
 
 **Group Meetings**
 
-1. [Lab Meetings](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Requirements-Specification)
+* [Lab Meetings](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Lab-Meetings)
 
 
 **Project Part 2**
