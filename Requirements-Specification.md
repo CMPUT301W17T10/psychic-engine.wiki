@@ -5,11 +5,11 @@
 **US 06.01.01: As a participant, I want to optionally attach my current location to a mood event.** <br>
 
 
-**Use Case 1: Add mood event**
+**Use Case 1: Add Mood Event**
 
 |Category| Description |
 | :------------- |:-------------|
-| Name      | Add mood event
+| Name      | Add Mood Event
 | Participating Actors| Participant
 | Goals | Add a mood event to the participants mood history
 | Triggers | Participant has a mood they would like to add
@@ -19,7 +19,7 @@
 | Alternate Flow | 3. Participant enters emotional state and any combination of optional fields <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state as well as optional details <br> 
 | Exceptions | 3. Participant does not enter an emotional state <br> 3.1 System prompts participant to enter emotional state <br> 3.2 Participant enters emotional state <br> 3.3 System saves mood event <br> 4. System will not save mood event <br> 4.1 System throws error to participant
 | Qualities |
-| Includes |
+| Includes | Add Current Location
 | Extends |
 | Related Artifacts |
 <br>
