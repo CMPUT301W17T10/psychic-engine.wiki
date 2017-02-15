@@ -43,6 +43,28 @@
 | Includes |
 | Extends |
 | Related Artifacts |
+<br>
+
+**US 01.05.01: As a participant I want to edit the details of a given mood event of mine.** <br>
+
+**Use Case 3: Edit Mood Event**
+
+|Category| Description |
+| :------------- |:-------------|
+| Name      | Edit Mood Event
+| Participating Actors| Participant
+| Goals | Edit a mood event of the participant
+| Triggers | Participant indicates they would like to edit a mood event.
+| Pre-Condition | 1. Participant is currently on their own profile page 
+| Post-Condition | The corresponding mood event has been edited to the participants specification.
+| Basic Flow | 1. Participant enters which mood event they would like to edit <br> 2. Participant edits the details of the mood event to their specification <br> 3. System saves the mood event with the edits the participant has made.
+| Alternate Flow | 2. Participant edits the details of the mood event to their specification <br> 3. Participant indicates that they would like to discard their changes. <br> 4. System does not alter the mood event.
+| Exceptions | 
+| Qualities | 1. If the participant does not enter a change for the emotional state, the emotional state will remain unedited instead of being saved as a null emotional state. <br> 2. System will not allow an option for the participant to edit a mood event that is not on their profile 
+| Includes |
+| Extends |
+| Related Artifacts |
+<br>
 
 **Other Details**<br>
 **US 02.01.01: As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).** <br>
