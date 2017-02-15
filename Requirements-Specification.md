@@ -22,7 +22,7 @@ As a participant, I want to express the reason why for a mood event using a brie
 
 |Category| Description |
 | :------------- |:-------------:|
-| Name      | Expressing reason for a mood event
+| Name      | Expressing reason for a mood event using text
 | Participating Actors| Participant
 | Goals | To describe mood event using a brief textual explanation
 | Triggers | Entering textual explanation into textbox
