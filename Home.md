@@ -9,4 +9,4 @@ Welcome to the psychic-engine wiki!
 
 3. [Release Planning](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Release-Planning)
 
-4. [Glossary and Information Sources](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Requirements-Specification)
+4. [Glossary and Information Sources](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Glossary-and-Information-Sources)
