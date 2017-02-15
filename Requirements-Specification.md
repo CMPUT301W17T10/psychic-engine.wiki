@@ -16,7 +16,7 @@
 | Pre-Condition | Participant knows their emotional state
 | Post-Condition | Mood event is added to mood history with current date and time, required emotional state, optional trigger, optional location and optional social situation. Consistent emoticons and colors depicts and distinguishes the emotional state
 | Basic Flow | 1. Participant indicates they would like to add a mood event <br> 2. System prompts participant to enter emotional state, trigger and social situation <br> 3. Participant enters emotional state <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state
-| Alternate Flow | 3. Participant enters emotional state and any combination of optional fields <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state as well as optional fields <br> 
+| Alternate Flow | 3. Participant enters emotional state and any combination of optional fields <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state as well as optional details <br> 
 | Exceptions | 3. Participant does not enter an emotional state <br> 3.1 System prompts participant to enter emotional state <br> 3.2 Participant enters emotional state <br> 3.3 System saves mood event <br> 4. System will not save mood event <br> 4.1 System throws error to participant
 | Qualities |
 | Includes |
