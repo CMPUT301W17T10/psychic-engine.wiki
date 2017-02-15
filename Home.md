@@ -7,6 +7,6 @@ Welcome to the psychic-engine wiki!
 
 2. [User Interface Mockup and Storyboard](https://github.com/CMPUT301W17T10/psychic-engine/wiki/User-Interface-Mockup-and-Storyboard)
 
-3. [Release Planning](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Requirements-Specification)
+3. [Release Planning](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Release-Planning)
 
 4. [Glossary and Information Sources](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Requirements-Specification)
