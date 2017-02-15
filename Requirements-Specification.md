@@ -36,9 +36,9 @@
 | Triggers | Participant has a mood they would like to view
 | Pre-Condition | 1. Participant knows which mood event they would like to view <br> 2. Participant is currently on a page that has a selection of mood events to view
 | Post-Condition | The corresponding Mood view is displayed to the participant.
-| Basic Flow | 1. Participant indicates they would like to add a mood event <br> 2. System prompts participant to enter emotional state, trigger and social situation <br> 3. Participant enters emotional state <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state
+| Basic Flow | 1. Participant enters which mood event they would like to view <br> 2. System displays the corresponding Mood view to the participant <br> 
 | Alternate Flow | 
-| Exceptions | 3. Participant does not enter an emotional state <br> 3.1 System prompts participant to enter emotional state <br> 3.2 Participant enters emotional state <br> 3.3 System saves mood event <br> 4. System will not save mood event <br> 4.1 System throws error to participant
+| Exceptions | 
 | Qualities |
 | Includes |
 | Extends |
