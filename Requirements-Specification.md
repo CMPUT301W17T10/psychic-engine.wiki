@@ -1,19 +1,26 @@
---> User Story Number and Description here <br>
---> User Case # here
+# Moods
+**US 01.01.01: As a participant I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.** <br>
+**US 01.02.01: As a participant I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame and surprise.** <br>
+**US 01.03.01: As a participant I want consistent emoticons and colors to depict and distinguish the emotional states in any view.** <br>
+
+
+**Use Case 1: Add mood event**
 
 |Category| Description |
-| :------------- |:-------------:|
-| Name      |
-| Participating Actors|
-| Goals |
-| Triggers |
-| Pre-Condition |
-| Post-Condition |
-| Basic Flow |
-| Alternate Flow |
-| Exceptions |
+| :------------- |:-------------|
+| Name      | Add mood event
+| Participating Actors| Participant
+| Goals | Add a mood event to the participants mood history
+| Triggers | Participant has a mood they would like to add
+| Pre-Condition | Participant knows their emotional state
+| Post-Condition | Mood event is added to mood history with current date and time, required emotional state, optional trigger and optional social situation. Consistent emoticons and colors depicts and distinguishes the emotional state
+| Basic Flow | 1. Participant indicates they would like to add a mood event <br> 2. System prompts participant to enter emotional state, trigger and social situation <br> 3. Participant enters emotional state <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state
+| Alternate Flow | 3. Participant enters emotional state and trigger <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state <br> <br> 3. Participant enters emotional state and social situation <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state. <br> <br> 3. Participant enters emotional state, trigger and social situation <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state.
+| Exceptions | 3. Participant does not enter an emotional state <br> 3.1 System prompts participant to enter emotional state <br> 3.2 Participant enters emotional state <br> 3.3 System saves mood event <br> 4. System will not save mood event <br> 4.1 System throws error to participant
 | Qualities |
-
+| Includes |
+| Extends |
+| Related Artifacts |
 
 **Other Details**<br>
 US 02.01.01
