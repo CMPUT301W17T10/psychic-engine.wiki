@@ -84,3 +84,45 @@ As a participant, I want to express the reason why for a mood event using a phot
 | Includes |
 | Extends |
 | Related Artifacts |
+
+**Profile** <br>
+US 03.01.01 As a user, I want a profile with a unique username. <br>
+User Case #: Check Unique Name
+
+|Category| Description |
+| :------------- |:-------------|
+| Name| Check unique name
+| Participating Actors| Participant
+| Goals | Check for duplicate names in the system.
+| Triggers | Participant attempts to register a username already in the system.
+| Pre-Condition | Some username is already in the system
+| Post-Condition | Username registration is rejected and is not entered into the system
+| Basic Flow | 1. Participant clicks on register <br> 2. System prompts participant to enter a name <br> 3. Participant enters a username <br> 4. System checks if username is not taken (unique) <br> 5. System saves username into database
+| Alternate Flow | Username is not unique and participant prompted to enter another username
+| Exceptions | 3a Empty username field <br> 3a.1 System returns to step 2.
+| Qualities |
+| Includes |
+| Extends |
+| Related Artifacts |
+
+**Geolocation and Maps**<br>
+**US 06.01.01 As a participant, I want to optionally attach my current location to a mood event.** <br>
+
+
+**User Case #: Add Current Location**
+
+|Category| Description |
+| :------------- |:-------------|
+| Name| Add Current Location
+| Participating Actors| Participant
+| Goals | Include the participant's location during a new mood event
+| Triggers | Participant would like to add their location during a new mood event
+| Pre-Condition | Participant is adding a new mood event
+| Post-Condition | Participant's current location is included to the mood event
+| Basic Flow | 1. Participant indicates that they would like to add an item <br> 2. System prompts participant to enter emotional state, optional trigger, optional social situation, and check mark box to optionally add their current location. <br> 3. Participant enters details and indicates that their current location should be added. <br> 4. System will save mood event details including location to their mood history.
+| Alternate Flow |
+| Exceptions |
+| Qualities |
+| Includes | Add Mood Event
+| Extends |
+| Related Artifacts |
