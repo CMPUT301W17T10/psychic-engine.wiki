@@ -45,7 +45,7 @@
 | Related Artifacts |
 
 **Other Details**<br>
-**US 02.01.01: As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words). ** <br>
+**US 02.01.01: As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).** <br>
 
 
 **User Case # here** <br>
@@ -69,7 +69,7 @@
 **US 02.02.01: As a participant, I want to express the reason why for a mood event using a photograph.** <br>
 
 
-**User Case # here ** <br>
+**User Case # here** <br>
 
 |Category| Description |
 | :------------- |:-------------:|
