@@ -2,7 +2,11 @@ Welcome to the psychic-engine wiki!
 
 
 **Project Part 2**
+
 1. [Requirements Specification](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Requirements-Specification)
+
 2. [User Interface Mockup and Storyboard](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Requirements-Specification)
+
 3. [Release Planning](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Requirements-Specification)
+
 4. [Glossary and Information Sources](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Requirements-Specification)
