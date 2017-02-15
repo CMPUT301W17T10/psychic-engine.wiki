@@ -1,3 +1,4 @@
+Feb. 14
 Progress
 * held group meeting on Saturday to divide tasks
 * looked over UI prototype
