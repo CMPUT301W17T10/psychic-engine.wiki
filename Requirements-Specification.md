@@ -15,12 +15,10 @@
 | Qualities |
 
 
-**Other Details**
-
+**Other Details**<br>
 US 02.01.01
 As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words). <br>
---> User Case # here
-
+--> User Case # here <br>
 |Category| Description |
 | :------------- |:-------------:|
 | Name      | Expressing reason for a mood event
