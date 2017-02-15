@@ -2,6 +2,7 @@
 **US 01.01.01: As a participant I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.** <br>
 **US 01.02.01: As a participant I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame and surprise.** <br>
 **US 01.03.01: As a participant I want consistent emoticons and colors to depict and distinguish the emotional states in any view.** <br>
+**US 06.01.01: As a participant, I want to optionally attach my current location to a mood event.** <br>
 
 
 **Use Case 1: Add mood event**
@@ -13,9 +14,30 @@
 | Goals | Add a mood event to the participants mood history
 | Triggers | Participant has a mood they would like to add
 | Pre-Condition | Participant knows their emotional state
-| Post-Condition | Mood event is added to mood history with current date and time, required emotional state, optional trigger and optional social situation. Consistent emoticons and colors depicts and distinguishes the emotional state
+| Post-Condition | Mood event is added to mood history with current date and time, required emotional state, optional trigger, optional location and optional social situation. Consistent emoticons and colors depicts and distinguishes the emotional state
 | Basic Flow | 1. Participant indicates they would like to add a mood event <br> 2. System prompts participant to enter emotional state, trigger and social situation <br> 3. Participant enters emotional state <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state
-| Alternate Flow | 3. Participant enters emotional state and trigger <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state <br> <br> 3. Participant enters emotional state and social situation <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state. <br> <br> 3. Participant enters emotional state, trigger and social situation <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state.
+| Alternate Flow | 3. Participant enters emotional state and any combination of optional fields <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state as well as optional fields <br> 
+| Exceptions | 3. Participant does not enter an emotional state <br> 3.1 System prompts participant to enter emotional state <br> 3.2 Participant enters emotional state <br> 3.3 System saves mood event <br> 4. System will not save mood event <br> 4.1 System throws error to participant
+| Qualities |
+| Includes |
+| Extends |
+| Related Artifacts |
+<br>
+
+**US 01.04.01: As a participant I want to view a given mood event and all its available details.** <br>
+
+**Use Case 2: View mood event**
+
+|Category| Description |
+| :------------- |:-------------|
+| Name      | View mood event
+| Participating Actors| Participant
+| Goals | View a mood event and its details
+| Triggers | Participant has a mood they would like to view
+| Pre-Condition | 1. Participant knows which mood event they would like to view <br> 2. Participant is currently on a page that has a selection of mood events to view
+| Post-Condition | The corresponding Mood view is displayed to the participant.
+| Basic Flow | 1. Participant indicates they would like to add a mood event <br> 2. System prompts participant to enter emotional state, trigger and social situation <br> 3. Participant enters emotional state <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state
+| Alternate Flow | 
 | Exceptions | 3. Participant does not enter an emotional state <br> 3.1 System prompts participant to enter emotional state <br> 3.2 Participant enters emotional state <br> 3.3 System saves mood event <br> 4. System will not save mood event <br> 4.1 System throws error to participant
 | Qualities |
 | Includes |
