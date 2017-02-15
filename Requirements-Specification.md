@@ -16,6 +16,10 @@
 
 
 **Other Details**
+
+--> User Story Number and Description here <br>
+--> User Case # here
+
 |Category| Description |
 | :------------- |:-------------:|
 | Name      | Expressing reason for a mood event
