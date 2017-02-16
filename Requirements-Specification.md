@@ -186,11 +186,11 @@
 | Goals | Request to follow other participants.
 | Triggers | Participant has another participant in mind they would like to follow.
 | Pre-Condition | Participant knows who they are following. <br> Target profile must be valid. <br> The Follow button must be available and not "Cancel"
-| Post-Condition | Participant successfully requested to follow their target recipient and the follow button is replaced by "Cancel".
+| Post-Condition | Participant successfully requested to follow their target recipient.
 | Basic Flow | 1. Participant searches for their target profile. <br> 2. The target must have the option to follow available. <br> 3. After the user "follows" the request is sent and the button is replaced by "Cancel".
 | Alternate Flow | 
-| Exceptions | Participant's search returns no matching profiles.
-| Qualities | Participant should be able to cancel their follow requests.
+| Exceptions | Participant's search returns no matching profiles. Participants Request already sent. Participants Request already accepted.
+| Qualities |
 | Includes | Search Event(?)
 | Extends |
 | Related Artifacts |
