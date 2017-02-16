@@ -190,7 +190,7 @@
 | Basic Flow | 1. Participant searches for their target profile. <br> 2. The target must have the option to follow available. <br> 3. After the user "follows" the request is sent and the button is replaced by "Cancel".
 | Alternate Flow | 
 | Exceptions | Participant's search returns no matching profiles.
-| Qualities |
+| Qualities | Participant should be able to cancel their follow requests.
 | Includes | Search Event(?)
 | Extends |
 | Related Artifacts |
