@@ -1,1 +1,4 @@
-To be filled...
+#Glossary and Information Sources
+
+|Term| Definition |
+| :------------- |:-------------|
