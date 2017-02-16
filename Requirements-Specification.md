@@ -306,7 +306,28 @@ As a participant, I want to specify the social situation for a mood event to be 
 | Related Artifacts |
 <br>
 
+#"Wow" Factor
 
+**US 02.04.01
+As a participant, I want to be able to see a statistical information about a user's mood over time as a feature of a user's profile.
+
+**User Case # here** <br>
+
+|Category| Description |
+| :------------- |:-------------:|
+| Name      | Want to see statistical information about a user's mood
+| Participating Actors| Participant
+| Goals | To be able to see statistical information about a user's mood between a time range on the user's profile
+| Triggers | Navigate to a statistical information tab on a user's profile
+| Pre-Condition | Have navigated to a user's profile
+| Post-Condition | Statistical information about profile is provided
+| Basic Flow | 1. User navigates to statistical information tab <br> 2. User is able to see statistcal information about the mood <br>
+| Alternate Flow | 
+| Exceptions |
+| Qualities |
+| Includes |
+| Extends |
+| Related Artifacts |
 
 
 
