@@ -141,4 +141,7 @@ By requesting to follow the person, the user reveals their profile details to th
 The Manage Followers view allows the user to keep track of the people they are following and their followers.  The delete icon on the right hand side of each person allows the user to remove the person from their following or follower list.  A dialog box will appear when it is tapped to confirm the users action.  In the Follow Request tab, the user can see a list of people who wish to follow them.  In each tab, the user can tap on the person in the list to see the persons profile.
 
 Notes:
-* emoticons will eventually have different faces 
+* emoticons will eventually have different faces
+* could be more user friendly to have mood views as dialog boxes rather than a new activity
+* or have dialog boxes with a button/link to the mood view (which is more accommodating of future changes like comments)
+* swiping up and down could navigate between mood views in the news feed, whereas swiping left and right navigates between mood views belonging to the same user 
