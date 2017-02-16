@@ -143,7 +143,7 @@ As a system administrator, I want the storage for each photographic image to be 
 | Goals | To stop images from being uploaded that are larger than 65536 bytes
 | Triggers | User attempts to upload image that is larger than 65536 bytes
 | Pre-Condition | Have navigated to a page where you are customizing and creating your mood. Must have a photograph saved on phone. Photograph that is being uploaded is more than 65536 bytes
-| Post-Condition | Photograph is valid and ready to be set as photographic mood
+| Post-Condition | Photograph is not valid and a proper error message is shown
 | Basic Flow | 1. User navigates to browse <br> 2. User selects picture <br> 3. Picture is larger than 65536 bytes
 | Alternate Flow |
 | Exceptions |
