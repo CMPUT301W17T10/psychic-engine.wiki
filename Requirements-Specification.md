@@ -195,7 +195,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 | Extends |
 | Related Artifacts |
 
-**Geolocation and Maps**<br>
+#Geolocation and Maps
 **US 06.01.01 As a participant, I want to optionally attach my current location to a mood event.** <br>
 
 
