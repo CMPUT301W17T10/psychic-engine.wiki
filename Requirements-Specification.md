@@ -238,6 +238,34 @@
 <br>
 
 
+**US 05.04.01 As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week.**
+
+**US 05.05.01 As a participant, I want to filter my mood following list to show only mood events with a particular emotional state.**
+
+**US 05.06.01 As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.**
+
+
+|Category| Description |
+| :------------- |:-------------|
+| Name      | Handle Filter Event
+| Participating Actors| Participant
+| Goals | Filter the mood following list.
+| Triggers | Participant selects the filter option.
+| Pre-Condition | Participant knows what they want to filter. 
+| Post-Condition | Participant is able to view the new "following" mood list under the filters applied.
+| Basic Flow | 1. Participant indicates they would like to apply filter. <br> 2.System prompts user to filter based on events that occured in the recent week. <br> 2.1 System prompts user to filter based on events with a particular emotional state. <br> 2.2 System prompts user to filter based on events whose reason why text contains a given word. <br> 3. System applies one or combination of filters and updates the list accordingly.
+| Alternate Flow | 
+| Exceptions | 
+| Qualities | 
+| Includes | 
+| Extends |
+| Related Artifacts |
+<br>
+
+
+
+
+
 
 
 
