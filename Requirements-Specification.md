@@ -87,7 +87,7 @@
 | Related Artifacts |
 <br>
 
-**Other Details**<br>
+##Other Details
 **US 02.01.01: As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).** <br>
 
 
@@ -101,7 +101,7 @@
 | Triggers | Navigating to textbox and entering textual explanation into textbox
 | Pre-Condition | Have navigated to a page where you are customizing and creating your mood. Description must not be more than 20 characters or 3 words
 | Post-Condition | Description is valid and ready to be set as textual mood
-| Basic Flow | 1) User navigates to text box  2) User enters 3 words under 20 characters  3) Description is validated against constraints
+| Basic Flow | 1. User navigates to text box <br> 2. User enters 3 words under 20 characters <br> 3. Description is validated against constraints
 | Alternate Flow |
 | Exceptions | 
 | Qualities |
