@@ -249,7 +249,7 @@
 | Post-Condition | Participant is able to view the list in reverse chronological order.
 | Basic Flow | 1. System displays the list in reverse chronological order sorted by date and time.
 | Alternate Flow | 
-| Exceptions | 1. User has no accepted requests. <br> 1.1 System updates the list to show other participant's mood events upon accepting the user's folloe request.
+| Exceptions | 1. User has no accepted requests. <br> 1.1 System updates the list to show other participant's mood events upon accepting the user's follow request.
 | Qualities | 
 | Includes | 
 | Extends |
