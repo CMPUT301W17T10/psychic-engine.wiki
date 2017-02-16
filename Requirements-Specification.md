@@ -173,3 +173,27 @@
 | Includes | Add Mood Event
 | Extends |
 | Related Artifacts |
+
+**Mood Following and Sharing** <br>
+**US 05.01.01 As a participant, I want to ask another participant to follow their most recent mood event.**<br>
+
+**Use Case : Follow mood event **
+
+|Category| Description |
+| :------------- |:-------------|
+| Name      | Follow Mood Event
+| Participating Actors| Participant(s)
+| Goals | Request to follow other participants.
+| Triggers | Participant has another participant in mind they would like to follow.
+| Pre-Condition | Participant knows who they are following. <br> Participant searches the target's profile. <br> The Follow button must be availible and not "Cancel"
+| Post-Condition | Participant succesfully requested to follow their target recipient.
+| Basic Flow | 1. Participant searches for their target profile. <br> 2. The target must have the option to follow availible. <br> 3. After the user "follows" the request is sent and the button is replaced by "Cancel".
+| Alternate Flow | 
+| Exceptions | 
+| Qualities |
+| Includes | Search Event(?)
+| Extends |
+| Related Artifacts |
+<br>
+
+
