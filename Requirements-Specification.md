@@ -87,7 +87,7 @@
 | Related Artifacts |
 <br>
 
-##Other Details
+#Other Details
 **US 02.01.01: As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).** <br>
 
 
@@ -132,7 +132,7 @@
 **Profile** <br>
 **US 03.01.01 As a user, I want a profile with a unique username.** <br>
 
-
+#Profile
 **User Case #: Check Unique Name**
 
 |Category| Description |
