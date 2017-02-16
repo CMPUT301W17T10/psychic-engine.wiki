@@ -139,3 +139,6 @@ By requesting to follow the person, the user reveals their profile details to th
 ![FollowRequests](http://i.imgur.com/jLtK1jH.png)
 
 The Manage Followers view allows the user to keep track of the people they are following and their followers.  The delete icon on the right hand side of each person allows the user to remove the person from their following or follower list.  A dialog box will appear when it is tapped to confirm the users action.  In the Follow Request tab, the user can see a list of people who wish to follow them.  In each tab, the user can tap on the person in the list to see the persons profile.
+
+Notes:
+* emoticons will eventually have different faces 
