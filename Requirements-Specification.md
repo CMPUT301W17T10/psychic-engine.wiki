@@ -182,7 +182,7 @@
 |Category| Description |
 | :------------- |:-------------|
 | Name      | Follow Mood Event
-| Participating Actors| Participant(s)
+| Participating Actors| Participant
 | Goals | Request to follow other participants.
 | Triggers | Participant has another participant in mind they would like to follow.
 | Pre-Condition | Participant knows who they are following. <br> Target profile must be valid. <br> The Follow button must be available and not "Cancel"
@@ -202,7 +202,7 @@
 |Category| Description |
 | :------------- |:-------------|
 | Name      | Handle Request Permissions
-| Participating Actors| Participant(s)
+| Participating Actors| Participant
 | Goals | Accept or Deny requests sent by other participants.
 | Triggers | Participant wants to Accept/Deny requests.
 | Pre-Condition | Requests must be visible under the "Follow Requests" tab.
