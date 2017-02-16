@@ -129,10 +129,10 @@
 | Includes |
 | Extends |
 | Related Artifacts |
-**Profile** <br>
-**US 03.01.01 As a user, I want a profile with a unique username.** <br>
 
 #Profile
+**US 03.01.01 As a user, I want a profile with a unique username.** <br>
+
 **User Case #: Check Unique Name**
 
 |Category| Description |
