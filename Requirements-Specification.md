@@ -227,7 +227,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 | Name      | Follow Mood Event
 | Participating Actors| Participant
 | Goals | Request to follow other participants.
-| Triggers | Participant has another participant in mind they would like to follow.
+| Triggers | Participant searches profiles.
 | Pre-Condition | Participant knows who they are following. <br> Target profile must be valid. <br> The Follow button must be available and not "Cancel"
 | Post-Condition | Participant successfully requested to follow their target recipient.
 | Basic Flow | 1. Participant searches for their target profile. <br> 2. The target must have the option to follow available. <br> 3. After the user "follows" the request is sent and the button is replaced by "Cancel".
@@ -247,7 +247,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 | Name      | Handle Request Permissions
 | Participating Actors| Participant
 | Goals | Accept or Deny requests sent by other participants.
-| Triggers | Participant wants to Accept/Deny requests.
+| Triggers | Participant views Follow requests.
 | Pre-Condition | Requests must be visible under the "Follow Requests" tab.
 | Post-Condition | Profile request removed from "Follow Requests" tab. 
 | Basic Flow | 1. Participant indicates which profile they would like to Accept/Deny. <br> 2. System saves Profile to "followers" tab if Accepted.
