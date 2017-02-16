@@ -122,14 +122,13 @@
 | Triggers | Navigating to browse and selecting a photograph
 | Pre-Condition | Have navigated to a page where you are customizing and creating your mood. Must have a photograph saved on phone. Photograph must not be larger than 65536 bytes
 | Post-Condition | Photograph is valid and ready to be set as photographic mood
-| Basic Flow |
+| Basic Flow | 1. User navigates to browse <br> 2. User selects picture <br> 3. Picture is validated against constraints
 | Alternate Flow |
 | Exceptions |
 | Qualities |
 | Includes |
 | Extends |
 | Related Artifacts |
-
 **Profile** <br>
 **US 03.01.01 As a user, I want a profile with a unique username.** <br>
 
