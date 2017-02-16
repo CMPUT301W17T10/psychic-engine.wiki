@@ -177,7 +177,7 @@
 **Mood Following and Sharing** <br>
 **US 05.01.01 As a participant, I want to ask another participant to follow their most recent mood event.**<br>
 
-**Use Case : Follow mood event **
+**Use Case : Follow mood event**
 
 |Category| Description |
 | :------------- |:-------------|
