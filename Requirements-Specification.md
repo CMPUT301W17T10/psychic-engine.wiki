@@ -196,4 +196,24 @@
 | Related Artifacts |
 <br>
 
+**US 05.02.01 As a participant, I want to grant another participant permission to follow my most recent mood event.**<br>
+**Use Case : Handle Request Permissions**
+
+|Category| Description |
+| :------------- |:-------------|
+| Name      | Handle Request Permissions
+| Participating Actors| Participant(s)
+| Goals | Accept or Deny requests sent by other participants.
+| Triggers | Participant wants to Accept/Deny requests.
+| Pre-Condition | Requests must be visible under the "Follow Requests" tab.
+| Post-Condition | Profile request removed from "Follow Requests" tab. 
+| Basic Flow | 1. Participant indicates which profile they would like to Accept/Deny. <br> 2. System saves Profile to "followers" tab if Accepted.
+| Alternate Flow | 2. System does not save Profile if Denied.
+| Exceptions | 
+| Qualities |
+| Includes | 
+| Extends |
+| Related Artifacts |
+<br>
+
 
