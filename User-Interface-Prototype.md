@@ -145,3 +145,4 @@ Notes:
 * could be more user friendly to have mood views as dialog boxes rather than a new activity
 * or have dialog boxes with a button/link to the mood view (which is more accommodating of future changes like comments)
 * swiping up and down could navigate between mood views in the news feed, whereas swiping left and right navigates between mood views belonging to the same user 
+* each mood view will have a back button that brings the user back to the activity where the mood view was initiated, but focused on the current mood (the user may have swiped to another mood view).  
