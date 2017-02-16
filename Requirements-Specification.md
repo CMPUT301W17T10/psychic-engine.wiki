@@ -130,6 +130,28 @@
 | Extends |
 | Related Artifacts |
 
+**US 02.03.01
+As a system administrator, I want the storage for each photographic image to be under 65536 bytes.** <br>
+
+
+**User Case # here** <br>
+
+|Category| Description |
+| :------------- |:-------------:|
+| Name      | Want storage for photographic images to be under 65536 bytes
+| Participating Actors| Administrator
+| Goals | To stop images from being uploaded that are larger than 65536 bytes
+| Triggers | User attempts to upload image that is larger than 65536 bytes
+| Pre-Condition | Have navigated to a page where you are customizing and creating your mood. Must have a photograph saved on phone. Photograph that is being uploaded is more than 65536 bytes
+| Post-Condition | Photograph is valid and ready to be set as photographic mood
+| Basic Flow | 1. User navigates to browse <br> 2. User selects picture <br> 3. Picture is larger than 65536 bytes
+| Alternate Flow |
+| Exceptions |
+| Qualities |
+| Includes |
+| Extends |
+| Related Artifacts |
+
 #Profile
 **US 03.01.01 As a user, I want a profile with a unique username.** <br>
 
