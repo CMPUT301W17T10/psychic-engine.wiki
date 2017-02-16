@@ -215,33 +215,15 @@
 | Extends |
 | Related Artifacts |
 <br>
-**US 05.02.01 As a participant, I want to grant another participant permission to follow my most recent mood event.**<br>
-**Use Case : Handle Request Permissions**
 
-|Category| Description |
-| :------------- |:-------------|
-| Name      | Handle Request Permissions
-| Participating Actors| Participant(s)
-| Goals | Accept or Deny requests sent by other participants.
-| Triggers | Participant wants to Accept/Deny requests.
-| Pre-Condition | Requests must be visible under the "Follow Requests" tab.
-| Post-Condition | Profile request removed from "Follow Requests" tab. 
-| Basic Flow | 1. Participant indicates which profile they would like to Accept/Deny. <br> 2. System saves Profile to "followers" tab if Accepted.
-| Alternate Flow | 2. System does not save Profile if Denied.
-| Exceptions | 
-| Qualities |
-| Includes | 
-| Extends |
-| Related Artifacts |
-<br>
 
 
 **US 05.03.01 As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).**<br>
-**Use Case : Handle Followings List**
+**Use Case : Handle Following List**
 
 |Category| Description |
 | :------------- |:-------------|
-| Name      | Handle Request Permissions
+| Name      | Handle Following List
 | Participating Actors| Participant
 | Goals | View in reverse chronological order the list of mood events of the participants that the user has been granted to follow.
 | Triggers | Participant wants to view the list of mood events of profiles the user is following.
