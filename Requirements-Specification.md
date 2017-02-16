@@ -152,6 +152,28 @@ As a system administrator, I want the storage for each photographic image to be 
 | Extends |
 | Related Artifacts |
 
+**US 02.04.01
+As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.** <br>
+
+
+**User Case # here** <br>
+
+|Category| Description |
+| :------------- |:-------------:|
+| Name      | Want to specify the social situation for a mood event
+| Participating Actors| Participant
+| Goals | To specify social situation as one of the following: alone, with one other person, with two to several people, or with a crowd
+| Triggers | Navigate to social setting selector
+| Pre-Condition | Have navigated to a page where you are customizing and creating your mood.
+| Post-Condition | Social setting is set to one of the provided options
+| Basic Flow | 1. User navigates to browse <br> 2. User selects social setting <br>
+| Alternate Flow | 
+| Exceptions |
+| Qualities |
+| Includes |
+| Extends |
+| Related Artifacts |
+
 #Profile
 **US 03.01.01 As a user, I want a profile with a unique username.** <br>
 
