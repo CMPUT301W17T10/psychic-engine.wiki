@@ -28,6 +28,6 @@
 |14. Handle Filter Event |US 05.04.01, US 05.05.01, US 05.06.01
 |10. Add Current Location|US 06.01.01
 |Finis the missing Geolocation UC|US 06.02.01, US 06.03.01, US 06.04.01
-|Offline behaviour Use case|US 07.01.01
-|15. Statistical Event|US ????
+|16. Handle Offline Event|US 07.01.01
+|15. Statistical Event|Wow Factor
 <br>
