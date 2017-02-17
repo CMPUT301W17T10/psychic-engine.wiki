@@ -10,11 +10,10 @@
 | 6. Photograph Event|  US 02.02.01
 | 7. Storage Event| US 02.03.01
 | 9. Check Unique Name |US 03.01.01
-| 10.  | US 04.01.01
-|  Mood History!?!?|US 04.02.01
-|  Mood History!?!?|US 04.03.01
-|   Mood History!?!?|US 04.04.01
-|    |
+| 10. View Mood History | US 04.01.01
+| 11. Filter Mood history|US 04.02.01
+| 12. Filter by Emotional State|US 04.03.01
+| 13. Filter by Reason Why|US 04.04.01
 <br>
 
 **To be Completed by Part 5**
@@ -27,7 +26,9 @@
 |13. Handle Following List|US 05.03.01
 |14. Handle Filter Event |US 05.04.01, US 05.05.01, US 05.06.01
 |10. Add Current Location|US 06.01.01
-|Finis the missing Geolocation UC|US 06.02.01, US 06.03.01, US 06.04.01
+|19. Mood History Map|US 06.02.01
+|20. Mood Following Map|US 06.03.01
+|21. Recent Nearby Map|US 06.04.01
 |16. Handle Offline Event|US 07.01.01
 |15. Statistical Event|Wow Factor
 <br>
