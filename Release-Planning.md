@@ -18,6 +18,7 @@
 <br>
 
 **To be Completed by Part 5**
+
 |Use Case| Relevant User Stories |
 | :------------- |:-------------|
 |5. Expressing Reason Through Text|US 02.04.01
