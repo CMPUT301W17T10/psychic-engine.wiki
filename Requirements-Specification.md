@@ -214,24 +214,24 @@
 
 
 
-**US 04.03.01: As a participant I want to filter my mood history list to show only mood events wth a particular emotional state**
+#Mood History
+**US 04.03.01: As a participant I want to filter my mood history list to show only mood events with a particular emotional state**
 
 **Use Case N: Filter by Emotional State**
 
-
 |Category| Description |
 | :------------- |:-------------|
-| Name      | Follow Mood Event
+| Name      | Filter by Emotional State
 | Participating Actors| Participant
-| Goals | Request to follow other participants.
-| Triggers | Participant searches profiles.
-| Pre-Condition | Participant knows who they are following. <br> Target profile must be valid. <br> The Follow button must be available and not "Cancel"
-| Post-Condition | Participant successfully requested to follow their target recipient.
-| Basic Flow | 1. Participant searches for their target profile. <br> 2. The target must have the option to follow available. <br> 3. After the user "follows" the request is sent and the button is replaced by "Cancel".
-| Alternate Flow | 4. User may cancel an existing request and the system retracts the request sent.
-| Exceptions | Participant's search returns no matching profiles.
+| Goals | Display mood history list to show only mood event with a particular emotional state.
+| Triggers | Participant enters an emotional state they would like to filter by.
+| Pre-Condition | Participant knows what emotional state they want to filter by. <br> Participant is currently in a view that has a mood history list.
+| Post-Condition | Mood history list is displayed filtered by the specified emotional state.
+| Basic Flow | 1. Participant enters an emotional state to filter by. <br> 2. The system displays a mood history list that is filtered by the specified emotional state.
+| Alternate Flow | 
+| Exceptions | 
 | Qualities | 
-| Includes | Search Event(?)
+| Includes | 
 | Extends |
 | Related Artifacts |
 <br>
