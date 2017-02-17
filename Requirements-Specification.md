@@ -222,7 +222,28 @@
 | :------------- |:-------------|
 | Name      | Filter by Emotional State
 | Participating Actors| Participant
-| Goals | Display mood history list to show only mood event with a particular emotional state.
+| Goals | Display mood history list to show only mood events with a particular emotional state.
+| Triggers | Participant enters an emotional state they would like to filter by.
+| Pre-Condition | Participant knows what emotional state they want to filter by. <br> Participant is currently in a view that has a mood history list.
+| Post-Condition | Mood history list is displayed filtered by the specified emotional state.
+| Basic Flow | 1. Participant enters an emotional state to filter by. <br> 2. The system displays a mood history list that is filtered by the specified emotional state.
+| Alternate Flow | 
+| Exceptions | 
+| Qualities | 
+| Includes | 
+| Extends |
+| Related Artifacts |
+<br>
+
+**US 04.04.01: As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.**
+
+**Use Case N+1: Filter by Reason Why
+
+|Category| Description |
+| :------------- |:-------------|
+| Name      | Filter by Reason Why
+| Participating Actors| Participant
+| Goals | Display mood history list to show only mood events whose reason why text contains a given word.
 | Triggers | Participant enters an emotional state they would like to filter by.
 | Pre-Condition | Participant knows what emotional state they want to filter by. <br> Participant is currently in a view that has a mood history list.
 | Post-Condition | Mood history list is displayed filtered by the specified emotional state.
