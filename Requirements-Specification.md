@@ -275,7 +275,7 @@
 | Triggers | Participant selects the filter option.
 | Pre-Condition | Participant knows what they want to filter. 
 | Post-Condition | Participant is able to view the new "following" mood list under the filters applied.
-| Basic Flow | 1. Participant indicates they would like to apply filter. <br> 2.System prompts user to filter based on events that occured in the recent week. <br> 2.1 System prompts user to filter based on events with a particular emotional state. <br> 2.2 System prompts user to filter based on events whose reason why text contains a given word. <br> 3. System applies one or combination of filters and updates the list accordingly.
+| Basic Flow | 1. Participant indicates they would like to apply filter. <br> 2.System prompts user to filter based on events that occurred in the recent week. <br> 2.1 System prompts user to filter based on events with a particular emotional state. <br> 2.2 System prompts user to filter based on events whose reason why text contains a given word. <br> 3. System applies one or combination of filters and updates the list accordingly.
 | Alternate Flow | 
 | Exceptions | 
 | Qualities | 
@@ -315,12 +315,12 @@
 | :------------- |:-------------|
 | Name| Mood History Map
 | Participating Actors| Participant
-| Goals | Display map of mood events with locations from filtered mood history list
-| Triggers | Participant would like view their mood history list
+| Goals | Display map of mood events (emotional states) with locations from filtered mood history list
+| Triggers | Participant would like view the map of their mood history list
 | Pre-Condition | Mood history list contains mood events with locations
 | Post-Condition | Map of mood events with locations are displayed
-| Basic Flow | 1. Participant indicates that they would like to check their mood history list <br> 2. Participant adds filters to mood history list <br> 3. System displays map of mood events following the what is left after the filter 
-| Alternate Flow | 2. Participant does not add any filters <br> 2.1 System displays map of every mood event in the history with a location
+| Basic Flow | 1. Participant indicates that they would like to check the map of their filtered mood history list <br> <br> 2. System displays map of mood events following the what is left after the filter 
+| Alternate Flow |
 | Exceptions |
 | Qualities |
 | Includes | Handle Filter Event
@@ -337,11 +337,11 @@
 | Name| Mood Following Map
 | Participating Actors| Participant
 | Goals | Display map of mood events (emotional states and username) from the participants filtered mood following list that has a location
-| Triggers | Participant would like to view their mood following list
+| Triggers | Participant would like to view the map of their mood following list
 | Pre-Condition | Mood following list contains mood events with locations
 | Post-Condition | Map of mood event details displayed to participant in according to the filtered list
-| Basic Flow | 1. Participant indicates that they would like to view their following list <br> 2. System brings up view of the mood follow list<br> 3. Participant places any filters to the list to narrow results <br> 4. System will display a map that shows the mood event details in accordance to the filtered following list.
-| Alternate Flow | 3. Participant does not place any filters <br> 3.1 System displays a map of all mood event's details that contains a location
+| Basic Flow | 1. Participant indicates that they would like to view the map of their filtered following list <br> 2. System will display a map that shows the mood event details in accordance to the filtered following list.
+| Alternate Flow |
 | Exceptions |
 | Qualities |
 | Includes | Handle Filter Event
@@ -359,9 +359,9 @@
 | Participating Actors| Participant
 | Goals | Display a map with recent mood events of every participant within 5km that has a location attached.
 | Triggers | Participant would like to view nearby mood events
-| Pre-Condition | Mood event with a location is within 5km of the participant
+| Pre-Condition | There are mood events with a location within 5km of the participant
 | Post-Condition | Map is shown that displays all recent mood events with a location within 5km of the participant's current location
-| Basic Flow | 1. Participant indicates that they would like to view nearby mood events <br> 2. System displays the most recent mood events from other participants nearby the user within 5km.
+| Basic Flow | 1. Participant indicates that they would like to view nearby mood events <br> 2. System displays the most recent mood events from other participants nearby the user within 5km
 | Alternate Flow |
 | Exceptions |
 | Qualities |
