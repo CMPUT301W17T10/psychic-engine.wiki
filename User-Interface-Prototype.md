@@ -55,7 +55,7 @@ The History tab displays a record of all of the users moods.  The records can be
 * forward or reverse chronological order
 * by default moods are shown in reverse chronological order and all moods are displayed 
 
-The map icon allows the user to view moods that have geolocation information.  Likewise, the user can use the search feature to filter moods.  Tapping on a mood in the grid or list views will open up the [Mood View](#mood-view) for that mood.
+The map icon allows the user to view moods that have geolocation information.  Likewise, the user can use the search feature to filter moods.  Toggling the dialog icon on at the bottom right will display info about moods on the map. 
 
 ####Summary tab
 
