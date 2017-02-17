@@ -20,7 +20,7 @@
 
 |Use Case| Relevant User Stories |
 | :------------- |:-------------|
-|5. Expressing Reason Through Text|US 02.04.01
+|8. Expressing Reason Through Text|US 02.04.01
 |11. Follow Mood Event|US 05.01.01
 |12. Handle Request Permissions|US 05.02.01
 |13. Handle Following List|US 05.03.01
