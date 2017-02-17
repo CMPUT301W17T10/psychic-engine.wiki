@@ -269,9 +269,9 @@ As a participant, I want to filter my mood history list to show only mood events
 | Participating Actors| Participant
 | Goals | Display mood history list to show only mood events whose reason why text contains a given word.
 | Triggers | Participant enters an emotional state they would like to filter by.
-| Pre-Condition | Participant knows what emotional state they want to filter by. <br> Participant is currently in a view that has a mood history list.
-| Post-Condition | Mood history list is displayed filtered by the specified emotional state.
-| Basic Flow | 1. Participant enters an emotional state to filter by. <br> 2. The system displays a mood history list that is filtered by the specified emotional state.
+| Pre-Condition | Participant knows what word in the reason why text they want to filter by. <br> Participant is currently in a view that has a mood history list.
+| Post-Condition | Mood history list is displayed filtered by the word in the reason why text.
+| Basic Flow | 1. Participant enters a word in the reason why text they would like to filter by. <br> 2. The system displays a mood history list that is filtered by the word in the reason why text.
 | Alternate Flow | 
 | Exceptions | 
 | Qualities | 
