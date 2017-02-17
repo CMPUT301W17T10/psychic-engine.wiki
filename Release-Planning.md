@@ -23,7 +23,7 @@
 | :------------- |:-------------|
 |14. Follow Mood Event|US 05.01.01
 |15. Handle Request Permissions|US 05.02.01
-|16. Handle Following List|US 05.03.01
+|16. View Following List|US 05.03.01
 |17. Handle Filter Event |US 05.04.01, US 05.05.01, US 05.06.01
 |18. Add Current Location|US 06.01.01
 |19. Mood History Map|US 06.02.01
