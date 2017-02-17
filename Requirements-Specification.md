@@ -198,7 +198,7 @@
 #Mood History
 |Category| Description |
 | :------------- |:-------------:|
-| Name      | Sort Mood History
+| Name      | View Mood History
 | Participating Actors| Participant
 | Goals | To view mood history as a list, sorted by date, in reverse chronological order
 | Triggers | Navigate to history tab on a user's profile
