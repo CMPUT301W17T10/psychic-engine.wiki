@@ -454,9 +454,9 @@ As a participant, I want to filter my mood history list to show only mood events
 | Extends | Handle Filter Event
 | Related Artifacts |
 <br>
-#"Wow" Factor
+**"Wow" Factor**
 
-**US 02.04.01: As a participant, I want to be able to see a statistical information about a user's mood over time as a feature of a user's profile.
+**US 02.04.01: As a participant, I want to be able to see a statistical information about a user's mood over time as a feature of a user's profile.**
 
 **Use Case 22: Statistical Event** <br>
 
