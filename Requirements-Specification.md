@@ -94,7 +94,7 @@
 **Use Case 5: Expressing Reason through text** <br>
 
 |Category| Description |
-| :------------- |:-------------:|
+| :------------- |:-------------|
 | Name      | Expressing reason for a mood event using text
 | Participating Actors| Participant
 | Goals | To describe mood event using a brief textual explanation
@@ -115,7 +115,7 @@
 **Use Case 6: Photograph Event** <br>
 
 |Category| Description |
-| :------------- |:-------------:|
+| :------------- |:-------------|
 | Name      | Expressing reason for a mood event using a photograph
 | Participating Actors| Participant
 | Goals | To describe mood event using a photograph
@@ -137,7 +137,7 @@ As a system administrator, I want the storage for each photographic image to be 
 **Use Case 7: Photograph Storage Event** <br>
 
 |Category| Description |
-| :------------- |:-------------:|
+| :------------- |:-------------|
 | Name      | Want storage for photographic images to be under 65536 bytes
 | Participating Actors| Administrator
 | Goals | To stop images from being uploaded that are larger than 65536 bytes
@@ -159,7 +159,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 **Use Case 8: Social Event** <br>
 
 |Category| Description |
-| :------------- |:-------------:|
+| :------------- |:-------------|
 | Name      | Want to specify the social situation for a mood event
 | Participating Actors| Participant
 | Goals | To specify social situation as one of the following: alone, with one other person, with two to several people, or with a crowd
@@ -189,101 +189,16 @@ As a participant, I want to specify the social situation for a mood event to be 
 | Post-Condition | Username registration is rejected and is not entered into the system
 | Basic Flow | 1. Participant clicks on register <br> 2. System prompts participant to enter a name <br> 3. Participant enters a username <br> 4. System checks if username is not taken (unique) <br> 5. System saves username into database
 | Alternate Flow | Username is not unique and participant prompted to enter another username
-| Exceptions | 3a Empty username field <br> 3a.1 System returns to step 2.
-| Qualities |
+| Exceptions | 3. Empty username field <br> 3.1 System returns to step 2.
+| Qualities | 1. System will not register a null username into the system if the username field is empty. <br> 1.1 System will return to step 2.
 | Includes |
 | Extends |
 | Related Artifacts |
 
-#Geolocation and Maps
-**US 06.01.01 As a participant, I want to optionally attach my current location to a mood event.** <br>
-
-
-**Use Case 10: Add Current Location**
-
-|Category| Description |
-| :------------- |:-------------|
-| Name| Add Current Location
-| Participating Actors| Participant
-| Goals | Include the participant's location during a new mood event
-| Triggers | Participant would like to add their location during a new mood event
-| Pre-Condition | Participant is adding a new mood event
-| Post-Condition | Participant's current location is included to the mood event
-| Basic Flow | 1. Participant indicates that they would like to add an item <br> 2. System prompts participant to enter emotional state, optional trigger, optional social situation, and check mark box to optionally add their current location. <br> 3. Participant enters details and indicates that their current location should be added. <br> 4. System will save mood event details including location to their mood history.
-| Alternate Flow |
-| Exceptions |
-| Qualities |
-| Includes | Add Mood Event
-| Extends |
-| Related Artifacts |
-<br>
-**US 06.02.01: As a participant, I want to see a map of the mood events (showing their emotional states) from my filtered mood history list (that have locations).** <br>
-
-
-**User Case #: Mood History Map**
-
-|Category| Description |
-| :------------- |:-------------|
-| Name| Mood History Map
-| Participating Actors| Participant
-| Goals | Display map of mood events with locations from filtered mood history list
-| Triggers | Participant would like view their mood history list
-| Pre-Condition | Mood history list contains mood events with locations
-| Post-Condition | Map of mood events with locations are displayed
-| Basic Flow | 1. Participant indicates that they would like to check their mood history list <br> 2. Participant adds filters to mood history list <br> 3. System displays map of mood events following the what is left after the filter 
-| Alternate Flow | 2. Participant does not add any filters <br> 2.1 System displays map of every mood event in the history with a location 
-| Exceptions |
-| Qualities |
-| Includes | Handle Filter Event
-| Extends |
-| Related Artifacts |
-<br>
-**US 06.03.01: As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).** <br>
-
-
-**User Case #: Mood Following Map**
-
-|Category| Description |
-| :------------- |:-------------|
-| Name| Mood Following Map
-| Participating Actors| Participant
-| Goals | Display map of mood events (emotional states and username) from the participants filtered mood following list that has a location.
-| Triggers | Participant would like to view their mood following list
-| Pre-Condition | Mood following list contains mood events with locations
-| Post-Condition | Map of mood event details displayed to participant in according to the filtered list
-| Basic Flow | 1. Participant indicates that they would like to view their following list <br> 2. System brings up view of the mood follow list<br> 3. Participant places any filters to the list to narrow results <br> 4. System will display a map that shows the mood event details in accordance to the filtered following list.
-| Alternate Flow | 3. Participant does not place any filters <br> 3.1 System displays a map of all mood event's details that contains a location
-| Exceptions |
-| Qualities |
-| Includes | Handle Filter Event
-| Extends |
-| Related Artifacts |
-<br>
-**US 06.04.01: As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location.** <br>
-
-
-**User Case #: Recent Nearby Map**
-
-|Category| Description |
-| :------------- |:-------------|
-| Name| Recent Nearby Map
-| Participating Actors| Participant
-| Goals | Display a map with recent mood events of every participant within 5km that has a location attached.
-| Triggers | Participant would like to view nearby mood events
-| Pre-Condition | Mood event with a location is within 5km of the participant
-| Post-Condition | Map is shown that displays all recent mood events with a location within 5km of the participant's current location
-| Basic Flow | 1. Participant indicates that they would like to view nearby mood events <br> 2. System displays the most recent mood events from other participants nearby the user within 5km.
-| Alternate Flow |
-| Exceptions |
-| Qualities |
-| Includes | Handle Filter Event
-| Extends |
-| Related Artifacts |
-<br>
 #Mood Following and Sharing
 **US 05.01.01 As a participant, I want to ask another participant to follow their most recent mood event.**<br>
 
-**Use Case 11 : Follow mood event**
+**Use Case 10: Follow mood event**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -303,7 +218,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 <br>
 
 **US 05.02.01 As a participant, I want to grant another participant permission to follow my most recent mood event.**<br>
-**Use Case 12: Handle Request Permissions**
+**Use Case 11: Handle Request Permissions**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -325,7 +240,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 
 
 **US 05.03.01 As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).**<br>
-**Use Case 13: Handle Following List**
+**Use Case 12: Handle Following List**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -351,7 +266,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 
 **US 05.06.01 As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.**
 
-**Use Case 14: Handle Filter Event**
+**Use Case 13: Handle Filter Event**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -370,15 +285,100 @@ As a participant, I want to specify the social situation for a mood event to be 
 | Related Artifacts |
 <br>
 
+#Geolocation and Maps
+**US 06.01.01 As a participant, I want to optionally attach my current location to a mood event.** <br>
+
+
+**Use Case 14: Add Current Location**
+
+|Category| Description |
+| :------------- |:-------------|
+| Name| Add Current Location
+| Participating Actors| Participant
+| Goals | Include the participant's location during a new mood event
+| Triggers | Participant would like to add their location during a new mood event
+| Pre-Condition | Participant is adding a new mood event
+| Post-Condition | Participant's current location is included to the mood event
+| Basic Flow | 1. Participant indicates that they would like to add an item <br> 2. System prompts participant to enter emotional state, optional trigger, optional social situation, and check mark box to optionally add their current location. <br> 3. Participant enters details and indicates that their current location should be added. <br> 4. System will save mood event details including location to their mood history.
+| Alternate Flow |
+| Exceptions |
+| Qualities |
+| Includes | Add Mood Event
+| Extends |
+| Related Artifacts |
+<br>
+**US 06.02.01: As a participant, I want to see a map of the mood events (showing their emotional states) from my filtered mood history list (that have locations).** <br>
+
+
+**User Case 15: Mood History Map**
+
+|Category| Description |
+| :------------- |:-------------|
+| Name| Mood History Map
+| Participating Actors| Participant
+| Goals | Display map of mood events with locations from filtered mood history list
+| Triggers | Participant would like view their mood history list
+| Pre-Condition | Mood history list contains mood events with locations
+| Post-Condition | Map of mood events with locations are displayed
+| Basic Flow | 1. Participant indicates that they would like to check their mood history list <br> 2. Participant adds filters to mood history list <br> 3. System displays map of mood events following the what is left after the filter 
+| Alternate Flow | 2. Participant does not add any filters <br> 2.1 System displays map of every mood event in the history with a location 
+| Exceptions |
+| Qualities |
+| Includes | Handle Filter Event
+| Extends |
+| Related Artifacts |
+<br>
+**US 06.03.01: As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).** <br>
+
+
+**User Case 16: Mood Following Map**
+
+|Category| Description |
+| :------------- |:-------------|
+| Name| Mood Following Map
+| Participating Actors| Participant
+| Goals | Display map of mood events (emotional states and username) from the participants filtered mood following list that has a location.
+| Triggers | Participant would like to view their mood following list
+| Pre-Condition | Mood following list contains mood events with locations
+| Post-Condition | Map of mood event details displayed to participant in according to the filtered list
+| Basic Flow | 1. Participant indicates that they would like to view their following list <br> 2. System brings up view of the mood follow list<br> 3. Participant places any filters to the list to narrow results <br> 4. System will display a map that shows the mood event details in accordance to the filtered following list.
+| Alternate Flow | 3. Participant does not place any filters <br> 3.1 System displays a map of all mood event's details that contains a location
+| Exceptions |
+| Qualities |
+| Includes | Handle Filter Event
+| Extends |
+| Related Artifacts |
+<br>
+**US 06.04.01: As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location.** <br>
+
+
+**User Case 17: Recent Nearby Map**
+
+|Category| Description |
+| :------------- |:-------------|
+| Name| Recent Nearby Map
+| Participating Actors| Participant
+| Goals | Display a map with recent mood events of every participant within 5km that has a location attached.
+| Triggers | Participant would like to view nearby mood events
+| Pre-Condition | Mood event with a location is within 5km of the participant
+| Post-Condition | Map is shown that displays all recent mood events with a location within 5km of the participant's current location
+| Basic Flow | 1. Participant indicates that they would like to view nearby mood events <br> 2. System displays the most recent mood events from other participants nearby the user within 5km.
+| Alternate Flow |
+| Exceptions |
+| Qualities |
+| Includes | Handle Filter Event
+| Extends |
+| Related Artifacts |
+<br>
 #"Wow" Factor
 
 **US 02.04.01
 As a participant, I want to be able to see a statistical information about a user's mood over time as a feature of a user's profile.
 
-**Use Case 15: Statistical Event** <br>
+**Use Case 18: Statistical Event** <br>
 
 |Category| Description |
-| :------------- |:-------------:|
+| :------------- |:-------------|
 | Name      | Want to see statistical information about a user's mood
 | Participating Actors| Participant
 | Goals | To be able to see statistical information about a user's mood between a time range on the user's profile
@@ -399,7 +399,7 @@ As a participant, I want to be able to see a statistical information about a use
 
 **US 07.01.01 As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.**
 
-**Use Case 16: Offline Sync Event**
+**Use Case 19: Offline Sync Event**
 
 |Category| Description |
 | :------------- |:-------------|
