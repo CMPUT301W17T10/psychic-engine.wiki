@@ -11,36 +11,36 @@
 | :------------- |:-------------|
 | Name      | Add Mood Event
 | Participating Actors| Participant
-| Goals | Add a mood event to the participants mood history
+| Goals | Add a mood event to the participant's mood history
 | Triggers | Participant has a mood they would like to add
 | Pre-Condition | Participant knows their emotional state
-| Post-Condition | Mood event is added to mood history with current date and time, required emotional state, optional trigger, optional location and optional social situation. Consistent emoticons and colors depicts and distinguishes the emotional state
+| Post-Condition | Mood event is added to mood history with current date and time, required emotional state, optional trigger, optional location and optional social situation. Consistent emoticons and colors depicts and distinguishes the emotional state.
 | Basic Flow | 1. Participant indicates they would like to add a mood event <br> 2. System prompts participant to enter emotional state, trigger and social situation <br> 3. Participant enters emotional state <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state
 | Alternate Flow | 3. Participant enters emotional state and any combination of optional fields <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state as well as optional details <br> 
 | Exceptions | 3. Participant does not enter an emotional state <br> 3.1 System prompts participant to enter emotional state <br> 3.2 Participant enters emotional state <br> 3.3 System saves mood event <br> 4. System will not save mood event <br> 4.1 System throws error to participant
 | Qualities |
-| Includes | Add Current Location
+| Includes |
 | Extends |
 | Related Artifacts |
 <br>
 
 **US 01.04.01: As a participant I want to view a given mood event and all its available details.** <br>
 
-**Use Case 2: View mood event**
+**Use Case 2: View Mood Event**
 
 |Category| Description |
 | :------------- |:-------------|
-| Name      | View mood event
+| Name      | View Mood Event
 | Participating Actors| Participant
 | Goals | View a mood event and its details
 | Triggers | Participant has a mood they would like to view
 | Pre-Condition | 1. Participant knows which mood event they would like to view <br> 2. Participant is currently on a page that has a selection of mood events to view
-| Post-Condition | The corresponding Mood view is displayed to the participant.
-| Basic Flow | 1. Participant enters which mood event they would like to view <br> 2. System displays the corresponding Mood view to the participant <br> 
+| Post-Condition | The corresponding mood event details is displayed to the participant.
+| Basic Flow | 1. Participant enters which mood event they would like to view <br> 2. System displays the corresponding mood view to the participant <br> 
 | Alternate Flow | 
 | Exceptions | 
 | Qualities |
-| Includes |
+| Includes |View Mood History <br> View Following List
 | Extends |
 | Related Artifacts |
 <br>
@@ -75,13 +75,13 @@
 | Participating Actors| Participant
 | Goals | Delete a mood event of the participant
 | Triggers | Participant indicates they would like to delete a mood event.
-| Pre-Condition | 1. Participant is currently on their own profile page 
+| Pre-Condition | Participant is currently on their mood history
 | Post-Condition | 1. The corresponding mood event has been deleted. <br> 2. The corresponding mood event is removed from the mood history of the participant. 
-| Basic Flow | 1. Participant indicates which mood event they would like to delete <br> 2. System asks the participant to confirm the deletion <br> 3. Participant indicates they would like to confirm <br> 4. System deletes the corresponding mood event
+| Basic Flow | 1. Participant indicates which mood event they would like to delete <br> 2. System asks the participant to confirm the deletion <br> 3. Participant indicates they would like to confirm <br> 4. System deletes the corresponding mood event and updates list
 | Alternate Flow | 3. Participant indicates they wish to cancel <br> 4. System does not delete the mood event.
 | Exceptions | 
 | Qualities | 1. System will not allow an option for the participant to delete a mood event that is not on their profile 
-| Includes |
+| Includes | View Mood History
 | Extends |
 | Related Artifacts |
 <br>
@@ -90,19 +90,19 @@
 **US 02.01.01: As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).** <br>
 
 
-**Use Case 5: Expressing Reason through text** <br>
+**Use Case 5: Reason by Text** <br>
 
 |Category| Description |
 | :------------- |:-------------|
-| Name      | Expressing reason for a mood event using text
+| Name      | Reason by Text
 | Participating Actors| Participant
 | Goals | To describe mood event using a brief textual explanation
 | Triggers | Navigating to textbox when adding or editing mood event
 | Pre-Condition | Have navigated to a page where you are customizing and creating your mood. Description must not be more than 20 characters or 3 words
 | Post-Condition | Description of mood event is within constraints and ready to be set as textual mood
-| Basic Flow | 1. Participant navigates to text box when adding or editing a mood event <br> 2. System prompts participant to enter no more than 3 words or 20 characters for mood event reason <br> 3. Participant enters reason for mood event under the constraints <br> 4. System validates text request <br> 5. System registers new mood event or update a current one
+| Basic Flow | 1. Participant navigates to text box when adding or editing a mood event <br> 2. System prompts participant to enter no more than 3 words or 20 characters for mood event reason <br> 3. Participant enters reason for mood event under the constraints <br> 4. System validates text request
 | Alternate Flow |
-| Exceptions | 3. Participant enters more than 3 words and/or more than 20 characters <br> 3.1 System rejects text request <br> 2.2 System returns to step 2
+| Exceptions | 3. Participant enters more than 3 words and/or more than 20 characters <br> 3.1 Participant attempts to confirm text entry for mood event <br> 3.2 System rejects text request <br> 3.3 System returns to step 2
 | Qualities |
 | Includes | Add Mood Event <br> Edit Mood Event
 | Extends |
@@ -111,43 +111,43 @@
 **US 02.02.01: As a participant, I want to express the reason why for a mood event using a photograph.** <br>
 
 
-**Use Case 6: Photograph Event** <br>
+**Use Case 6: Reason by Photograph** <br>
 
 |Category| Description |
 | :------------- |:-------------|
-| Name      | Expressing reason for a mood event using a photograph
+| Name      | Reason by Photograph
 | Participating Actors| Participant
 | Goals | To describe mood event using a photograph
-| Triggers | Navigating to browse and selecting a photograph
-| Pre-Condition | Have navigated to a page where you are customizing and creating your mood. Must have a photograph saved on phone. Photograph must not be larger than 65536 bytes
+| Triggers | Navigating to 'Browse' and selecting a photograph
+| Pre-Condition | Have navigated to a page when editing or adding your mood event. Must have a photograph saved on phone. Photograph must not be larger than 65536 bytes
 | Post-Condition | Photograph is valid and ready to be set as photographic mood
-| Basic Flow | 1. User navigates to browse <br> 2. User selects picture <br> 3. Picture is validated against constraints
-| Alternate Flow |
-| Exceptions |
-| Qualities |
-| Includes |
+| Basic Flow | 1. Participant navigates to 'browse' <br> 2. Participant selects picture from file explorer <br> 3. System validates picture under constraints 4. System replaces the 'browse' position with the file name of the picture and a (x)
+| Alternate Flow | 2. Participant decides to go back <br> 2.1 System returns to add/edit mood event with no picture selected <br> 4.1 Participant would intends to cancel photo request <br> 4.2 Participant presses the (x) by the filename <br> 4.3 System clears file name and (x) and replaces with 'browse'
+| Exceptions | 
+| Qualities | Participant would be able to only select image files of various formats from the file explorer
+| Includes | Add Mood Event <br> Edit Mood Event
 | Extends |
 | Related Artifacts |
 <br>
 **US 02.03.01: As a system administrator, I want the storage for each photographic image to be under 65536 bytes.** <br>
 
 
-**Use Case 7: Photograph Storage Event** <br>
+**Use Case 7: Set Photograph Storage Limit** <br>
 
 |Category| Description |
 | :------------- |:-------------|
-| Name      | Want storage for photographic images to be under 65536 bytes
+| Name      | Set Photograph Storage Limit
 | Participating Actors| Administrator
 | Goals | To stop images from being uploaded that are larger than 65536 bytes
-| Triggers | User attempts to upload image that is larger than 65536 bytes
-| Pre-Condition | Have navigated to a page where you are customizing and creating your mood. Must have a photograph saved on phone. Photograph that is being uploaded is more than 65536 bytes
-| Post-Condition | Photograph is not valid and a proper error message is shown
-| Basic Flow | 1. User navigates to browse <br> 2. User selects picture <br> 3. Picture is larger than 65536 bytes
-| Alternate Flow |
+| Triggers | Administrator intends on setting limit on photograph size to 65536 bytes
+| Pre-Condition | Administrator is on the settings page
+| Post-Condition | Photograph size limit is set
+| Basic Flow | 1. Administrator intends on setting storage limit for photographs <br> 2. System prompts administrator to allow set limit of 65536 bytes <br> 3. Administrator allows limit to be set
+| Alternate Flow | 3. Administrator does not allow limit to be set
 | Exceptions |
 | Qualities |
 | Includes |
-| Extends |
+| Extends | Reason by Photograph
 | Related Artifacts |
 <br>
 
@@ -158,17 +158,17 @@
 
 |Category| Description |
 | :------------- |:-------------|
-| Name      | Want to specify the social situation for a mood event
+| Name      | Social Event
 | Participating Actors| Participant
-| Goals | To specify social situation as one of the following: alone, with one other person, with two to several people, or with a crowd
+| Goals | To specify social situation as one of the following: alone, with one other person, with two to several people, with a crowd, or none
 | Triggers | Navigate to social setting selector
-| Pre-Condition | Have navigated to a page where you are customizing and creating your mood.
+| Pre-Condition | Have navigated to a page where you are customizing and creating your mood
 | Post-Condition | Social setting is set to one of the provided options
-| Basic Flow | 1. User navigates to browse <br> 2. User selects social setting <br>
-| Alternate Flow | 
+| Basic Flow | 1. User navigates to social setting selector <br> 2. System prompts user to select setting <br> 3. Participant selects social setting <br> 4. System sets social setting 
+| Alternate Flow |
 | Exceptions |
 | Qualities |
-| Includes |
+| Includes | Add Mood Event <br> Edit Mood Event
 | Extends |
 | Related Artifacts |
 <br>
@@ -179,16 +179,16 @@
 
 |Category| Description |
 | :------------- |:-------------|
-| Name| Check unique name
+| Name| Check Unique Name
 | Participating Actors| Participant
 | Goals | Check for duplicate names in the system.
 | Triggers | Participant attempts to register a username already in the system.
 | Pre-Condition | Some username is already in the system
 | Post-Condition | Username registration is rejected and is not entered into the system
-| Basic Flow | 1. Participant clicks on register <br> 2. System prompts participant to enter a name <br> 3. Participant enters a username <br> 4. System checks if username is not taken (unique) <br> 5. System saves username into database
-| Alternate Flow | Username is not unique and participant prompted to enter another username
+| Basic Flow | 1. Participant clicks on 'register' <br> 2. System prompts participant to enter a username <br> 3. Participant enters a username <br> 4. System checks if username is not taken <br> 5. System saves username into database
+| Alternate Flow | 4. Username is taken <br> 4.1 System prompts participant that username is taken <br> 4.2 System returns to step 2
 | Exceptions | 3. Empty username field <br> 3.1 System returns to step 2.
-| Qualities | 1. System will not register a null username into the system if the username field is empty. <br> 1.1 System will return to step 2.
+| Qualities |
 | Includes |
 | Extends |
 | Related Artifacts |
@@ -206,7 +206,7 @@
 | Triggers | Navigate to history tab on a user's profile
 | Pre-Condition | Have navigated to a user's profile
 | Post-Condition | Mood history is shown as a list, sorted by date in reverse chronological order
-| Basic Flow | 1. User navigates to history tab <br> 2. User is able to see sorted mood history
+| Basic Flow | 1. Participant navigates to history tab <br> 2. Participant is able to see mood history list that is sorted by date, in reverse chronological order
 | Alternate Flow |
 | Exceptions |
 | Qualities |
@@ -223,15 +223,15 @@ As a participant, I want to filter my mood history list to show only mood events
 | :------------- |:-------------:|
 | Name      | Filter Mood History
 | Participating Actors| Participant
-| Goals | To view mood history as a list, showing only mood events that occured in the most recent week
+| Goals | To view mood history as a list, showing only mood events that occurred in the most recent week
 | Triggers | Navigating to a filter option
 | Pre-Condition | Have navigated to a user's profile and their history tab
-| Post-Condition | Mood history is filtered to show only mood events that occured in the most recent week
-| Basic Flow | 1. User navigates search option<br> 2. User filters by recent week<br> Filtered results are displayed
+| Post-Condition | Mood history is filtered to show only mood events that occurred in the most recent week
+| Basic Flow | 1. User navigates search option <br> 2. User filters by recent week<br> 3. Filtered results are displayed
 | Alternate Flow |
 | Exceptions |
 | Qualities |
-| Includes |
+| Includes | View Mood History
 | Extends |
 | Related Artifacts |
 
@@ -245,36 +245,36 @@ As a participant, I want to filter my mood history list to show only mood events
 | :------------- |:-------------|
 | Name      | Filter by Emotional State
 | Participating Actors| Participant
-| Goals | Display mood history list to show only mood events with a particular emotional state.
-| Triggers | Participant enters an emotional state they would like to filter by.
-| Pre-Condition | Participant knows what emotional state they want to filter by. <br> Participant is currently in a view that has a mood history list.
-| Post-Condition | Mood history list is displayed filtered by the specified emotional state.
-| Basic Flow | 1. Participant enters an emotional state to filter by. <br> 2. The system displays a mood history list that is filtered by the specified emotional state.
+| Goals | Display mood history list to show only mood events with a particular emotional state
+| Triggers | Participant enters an emotional state they would like to filter by
+| Pre-Condition | 1. Participant knows what emotional state they want to filter by <br> 2. Participant is currently in a view that has a mood history list
+| Post-Condition | Mood history list is displayed filtered by the specified emotional state
+| Basic Flow | 1. Participant enters an emotional state to filter by <br> 2. The system displays a mood history list that is filtered by the specified emotional state
 | Alternate Flow | 
 | Exceptions | 
 | Qualities | 
-| Includes | 
+| Includes | View Mood History
 | Extends |
 | Related Artifacts |
 <br>
 
 **US 04.04.01: As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.**
 
-**Use Case 13: Filter by Reason Why
+**Use Case 13: Filter by Reason
 
 |Category| Description |
 | :------------- |:-------------|
-| Name      | Filter by Reason Why
+| Name      | Filter by Reason
 | Participating Actors| Participant
 | Goals | Display mood history list to show only mood events whose reason why text contains a given word.
 | Triggers | Participant enters an emotional state they would like to filter by.
-| Pre-Condition | Participant knows what word in the reason why text they want to filter by. <br> Participant is currently in a view that has a mood history list.
-| Post-Condition | Mood history list is displayed filtered by the word in the reason why text.
-| Basic Flow | 1. Participant enters a word in the reason why text they would like to filter by. <br> 2. The system displays a mood history list that is filtered by the word in the reason why text.
+| Pre-Condition | 1. Participant knows what word in the reason why text they want to filter by <br> 2. Participant is currently in a view that has a mood history list
+| Post-Condition | Mood history list is displayed filtered by the word in the reason why text
+| Basic Flow | 1. Participant enters a word in the reason why text they would like to filter by <br> 2. The system displays a mood history list that is filtered by the word in the reason why text
 | Alternate Flow | 
 | Exceptions | 
 | Qualities | 
-| Includes | 
+| Includes | View Mood History
 | Extends |
 | Related Artifacts |
 <br>
@@ -282,41 +282,41 @@ As a participant, I want to filter my mood history list to show only mood events
 #Mood Following and Sharing
 **US 05.01.01: As a participant, I want to ask another participant to follow their most recent mood event.**<br>
 
-**Use Case 14: Follow mood event**
+**Use Case 14: Follow Mood Event**
 
 |Category| Description |
 | :------------- |:-------------|
 | Name      | Follow Mood Event
 | Participating Actors| Participant
-| Goals | Request to follow other participants.
-| Triggers | Participant searches profiles.
-| Pre-Condition | Participant knows who they are following. <br> Target profile must be valid. <br> The Follow button must be available and not "Cancel"
-| Post-Condition | Participant successfully requested to follow their target recipient.
-| Basic Flow | 1. Participant searches for their target profile. <br> 2. The target must have the option to follow available. <br> 3. After the user "follows" the request is sent and the button is replaced by "Cancel".
-| Alternate Flow | 4. User may cancel an existing request and the system retracts the request sent.
-| Exceptions | Participant's search returns no matching profiles.
+| Goals | Request to follow another participant's mood events
+| Triggers | Participant searches another participant's mood history
+| Pre-Condition | 1. Participant knows who they are following <br> 2. Target profile must be valid <br> 3. The 'Follow' button must be available and not 'Cancel' for some mood event
+| Post-Condition | Participant successfully requested to follow the target participant's mood events
+| Basic Flow | 1. Participant searches for their target profile <br> 2. Participant navigates to the target profile's <br> 3. Participant requests to the other participant's mood events <br> 4. System sends the request and the 'Follow' button is replaced by 'Cancel'
+| Alternate Flow | 4. User may cancel an existing request and the system retracts the request sent <br> 5. System replaces the 'Cancel' with 'Follow'
+| Exceptions | Participant's search returns no matching profiles
 | Qualities | 
-| Includes | Search Event(?)
+| Includes | View Mood History
 | Extends |
 | Related Artifacts |
 <br>
 
 **US 05.02.01: As a participant, I want to grant another participant permission to follow my most recent mood event.**<br>
-**Use Case 15: Handle Request Permissions**
+**Use Case 15: Handle Request**
 
 |Category| Description |
 | :------------- |:-------------|
-| Name      | Handle Request Permissions
+| Name      | Handle Request
 | Participating Actors| Participant
-| Goals | Accept or Deny requests sent by other participants.
-| Triggers | Participant views Follow requests.
-| Pre-Condition | Requests must be visible under the "Follow Requests" tab.
-| Post-Condition | Profile request removed from "Follow Requests" tab. 
-| Basic Flow | 1. Participant indicates which profile they would like to Accept/Deny. <br> 2. System saves Profile to "followers" tab if Accepted.
-| Alternate Flow | 2. System does not save Profile if Denied.
+| Goals | Accept or deny requests sent by other participants
+| Triggers | Participant views follow requests
+| Pre-Condition | Requests must be visible under the "Follow Requests" tab
+| Post-Condition | Profile request removed from "Follow Requests" tab
+| Basic Flow | 1. Participant indicates which mood event they would like to accept <br> 2. System saves the follower's profile to the mood event accepted
+| Alternate Flow | 1. Participant denies request for a follow <br> 2. System does not save the follower's profile to the mood event
 | Exceptions | 
 | Qualities |
-| Includes | 
+| Includes | Follow Mood Event
 | Extends |
 | Related Artifacts |
 <br>
@@ -324,19 +324,19 @@ As a participant, I want to filter my mood history list to show only mood events
 
 
 **US 05.03.01: As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).**<br>
-**Use Case 16: Handle Following List**
+**Use Case 16: View Following List**
 
 |Category| Description |
 | :------------- |:-------------|
-| Name      | Handle Following List
+| Name      | View Following List
 | Participating Actors| Participant
-| Goals | View in reverse chronological order the list of mood events of the participants that the user has been granted to follow.
-| Triggers | Participant wants to view the list of mood events of profiles the user is following.
-| Pre-Condition | Only participants who accepted the follow request will have their recent mood events listed. 
-| Post-Condition | Participant is able to view the list in reverse chronological order.
-| Basic Flow | 1. System displays the list in reverse chronological order sorted by date and time.
+| Goals | View in reverse chronological order the list of mood events of the participants that the user has been granted to follow
+| Triggers | Participant wants to view the list of mood events of profiles the user is following
+| Pre-Condition | Only participants who accepted the follow request will have their recent mood events listed.
+| Post-Condition | Participant is able to view the list in reverse chronological order
+| Basic Flow | 1. Participant intends to view the list of mood of events of following participants <br> 2. System displays the list in reverse chronological order sorted by date and time
 | Alternate Flow | 
-| Exceptions | 1. User has no accepted requests. <br> 1.1 System updates the list to show other participant's mood events upon accepting the user's follow request.
+| Exceptions | 1. User has no accepted requests <br> 1.1 System updates the list to show other participant's mood events upon accepting the user's follow request
 | Qualities | 
 | Includes | 
 | Extends |
@@ -356,11 +356,11 @@ As a participant, I want to filter my mood history list to show only mood events
 | :------------- |:-------------|
 | Name      | Handle Filter Event
 | Participating Actors| Participant
-| Goals | Filter the mood following list.
-| Triggers | Participant selects the filter option.
-| Pre-Condition | Participant knows what they want to filter. 
-| Post-Condition | Participant is able to view the new "following" mood list under the filters applied.
-| Basic Flow | 1. Participant indicates they would like to apply filter. <br> 2.System prompts user to filter based on events that occurred in the recent week. <br> 2.1 System prompts user to filter based on events with a particular emotional state. <br> 2.2 System prompts user to filter based on events whose reason why text contains a given word. <br> 3. System applies one or combination of filters and updates the list accordingly.
+| Goals | Filter the mood following list
+| Triggers | Participant selects the filter option
+| Pre-Condition | Participant knows what they want to filter
+| Post-Condition | Participant is able to view the new "Following" mood list under the filters applied
+| Basic Flow | 1. Participant indicates they would like to apply filter <br> 2.System prompts user to filter based on events that occurred in the recent week <br> 2.1 System prompts user to filter based on events with a particular emotional state <br> 2.2 System prompts user to filter based on events whose reason why text contains a given word <br> 3. System applies one or combination of filters and updates the list accordingly
 | Alternate Flow | 
 | Exceptions | 
 | Qualities | 
@@ -394,7 +394,7 @@ As a participant, I want to filter my mood history list to show only mood events
 **US 06.02.01: As a participant, I want to see a map of the mood events (showing their emotional states) from my filtered mood history list (that have locations).** <br>
 
 
-**User Case 19: Mood History Map**
+**Use Case 19: Mood History Map**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -408,14 +408,14 @@ As a participant, I want to filter my mood history list to show only mood events
 | Alternate Flow |
 | Exceptions |
 | Qualities |
-| Includes | Handle Filter Event
+| Includes | Handle Filter Event <br> View Mood History
 | Extends |
 | Related Artifacts |
 <br>
 **US 06.03.01: As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).** <br>
 
 
-**User Case 20: Mood Following Map**
+**Use Case 20: Mood Following Map**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -429,14 +429,14 @@ As a participant, I want to filter my mood history list to show only mood events
 | Alternate Flow |
 | Exceptions |
 | Qualities |
-| Includes | Handle Filter Event
+| Includes | Handle Filter Event, View Following List
 | Extends |
 | Related Artifacts |
 <br>
 **US 06.04.01: As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location.** <br>
 
 
-**User Case 21: Recent Nearby Map**
+**Use Case 21: Recent Nearby Map**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -496,8 +496,8 @@ As a participant, I want to filter my mood history list to show only mood events
 | Alternate Flow | 1. Participant makes no changes in offline mode. <br> 2. No changes will be synchronized when the device regains connectivity.
 | Exceptions | 
 | Qualities |
-| Includes | Add mood event, Delete mood event, View mood event, Edit mood event.
-| Extends |
+| Includes | 
+| Extends | Add Mood event, Delete Mood Event, View Mood Event, Edit Mood Event.
 | Related Artifacts |
 <br> 
 
