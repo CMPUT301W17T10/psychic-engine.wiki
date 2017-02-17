@@ -9,6 +9,7 @@
 | 5. Expressing Reason Through Text|  US 02.01.01
 | 6. Photograph Event|  US 02.02.01
 | 7. Storage Event| US 02.03.01
+|8. Social Event|US 02.04.01
 | 9. Check Unique Name |US 03.01.01
 | 10. View Mood History | US 04.01.01
 | 11. Filter Mood history|US 04.02.01
@@ -20,7 +21,6 @@
 
 |Use Case| Relevant User Stories |
 | :------------- |:-------------|
-|8. Expressing Reason Through Text|US 02.04.01
 |14. Follow Mood Event|US 05.01.01
 |15. Handle Request Permissions|US 05.02.01
 |16. Handle Following List|US 05.03.01
