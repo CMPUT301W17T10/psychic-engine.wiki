@@ -91,7 +91,7 @@
 **US 02.01.01: As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).** <br>
 
 
-**User Case 5: Expressing Reason through text** <br>
+**Use Case 5: Expressing Reason through text** <br>
 
 |Category| Description |
 | :------------- |:-------------:|
@@ -112,7 +112,7 @@
 **US 02.02.01: As a participant, I want to express the reason why for a mood event using a photograph.** <br>
 
 
-**User Case 6: Photograph Event** <br>
+**Use Case 6: Photograph Event** <br>
 
 |Category| Description |
 | :------------- |:-------------:|
@@ -134,7 +134,7 @@
 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.** <br>
 
 
-**User Case 7: Photograph Storage Event** <br>
+**Use Case 7: Photograph Storage Event** <br>
 
 |Category| Description |
 | :------------- |:-------------:|
@@ -156,7 +156,7 @@ As a system administrator, I want the storage for each photographic image to be 
 As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.** <br>
 
 
-**User Case 8: Social Event** <br>
+**Use Case 8: Social Event** <br>
 
 |Category| Description |
 | :------------- |:-------------:|
@@ -177,7 +177,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 #Profile
 **US 03.01.01 As a user, I want a profile with a unique username.** <br>
 
-**User Case 9: Check Unique Name**
+**Use Case 9: Check Unique Name**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -199,7 +199,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 **US 06.01.01 As a participant, I want to optionally attach my current location to a mood event.** <br>
 
 
-**User Case 10: Add Current Location**
+**Use Case 10: Add Current Location**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -312,7 +312,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 **US 02.04.01
 As a participant, I want to be able to see a statistical information about a user's mood over time as a feature of a user's profile.
 
-**User Case 15: Statistical Event** <br>
+**Use Case 15: Statistical Event** <br>
 
 |Category| Description |
 | :------------- |:-------------:|
@@ -330,7 +330,30 @@ As a participant, I want to be able to see a statistical information about a use
 | Extends |
 | Related Artifacts |
 
+<br>
 
+#Offline Behavior
+
+**US 07.01.01 As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.**
+
+**Use Case 16: Offline Sync Event**
+
+|Category| Description |
+| :------------- |:-------------|
+| Name      | Offline Sync Event
+| Participating Actors| Participant
+| Goals | Sync offline changes to online
+| Triggers | Participant has made changes in offline mode.
+| Pre-Condition | 1. Participant must be Offline mode.
+| Post-Condition | Changes are synchronized when the device regains connectivity.
+| Basic Flow | 1. Participant Add/Delete/Edit a mood event while in offline mode. <br> 2. Device regains Connectivity. <br> 3. Changes made are synchronized.
+| Alternate Flow | 1. Participant makes no changes in offline mode. <br> 2. No changes will be synchronized when the device regains connectivity.
+| Exceptions | 
+| Qualities |
+| Includes | Add mood event, Delete mood event, View mood event, Edit mood event.
+| Extends |
+| Related Artifacts |
+<br> 
 
 
 
