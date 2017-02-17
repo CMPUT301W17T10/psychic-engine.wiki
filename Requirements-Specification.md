@@ -98,14 +98,14 @@
 | Name      | Expressing reason for a mood event using text
 | Participating Actors| Participant
 | Goals | To describe mood event using a brief textual explanation
-| Triggers | Navigating to textbox and entering textual explanation into textbox
+| Triggers | Navigating to textbox when adding or editing mood event
 | Pre-Condition | Have navigated to a page where you are customizing and creating your mood. Description must not be more than 20 characters or 3 words
-| Post-Condition | Description is valid and ready to be set as textual mood
-| Basic Flow | 1. User navigates to text box <br> 2. User enters 3 words under 20 characters <br> 3. Description is validated against constraints
+| Post-Condition | Description of mood event is within constraints and ready to be set as textual mood
+| Basic Flow | 1. Participant navigates to text box when adding or editing a mood event <br> 2. System prompts participant to enter no more than 3 words or 20 characters for mood event reason. 3. Participant enters reason for mood event under the constraints <br> 4. System validates text request 5. System registers new mood event or update a current one
 | Alternate Flow |
-| Exceptions | 
+| Exceptions | 3. Participant enters more than 3 words and/or more than 20 characters <br> 3.1 System rejects text request <br> 2.2 System returns to step 2
 | Qualities |
-| Includes |
+| Includes | Add Mood Event <br> Edit Mood Event
 | Extends |
 | Related Artifacts |
 <br>
