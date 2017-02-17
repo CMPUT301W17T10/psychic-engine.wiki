@@ -29,3 +29,4 @@
 |Finis the missing Geolocation UC|US 06.02.01, US 06.03.01, US 06.04.01
 |Offline behaviour Use case|US 07.01.01
 |15. Statistical Event|US ????
+<br>
