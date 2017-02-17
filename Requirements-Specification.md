@@ -91,7 +91,7 @@
 **US 02.01.01: As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).** <br>
 
 
-**User Case # here** <br>
+**User Case 5: Expressing Reason through text** <br>
 
 |Category| Description |
 | :------------- |:-------------:|
@@ -112,7 +112,7 @@
 **US 02.02.01: As a participant, I want to express the reason why for a mood event using a photograph.** <br>
 
 
-**User Case # here** <br>
+**User Case 6: Photograph Event** <br>
 
 |Category| Description |
 | :------------- |:-------------:|
@@ -134,7 +134,7 @@
 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.** <br>
 
 
-**User Case # here** <br>
+**User Case 7: Photograph Storage Event** <br>
 
 |Category| Description |
 | :------------- |:-------------:|
@@ -156,7 +156,7 @@ As a system administrator, I want the storage for each photographic image to be 
 As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.** <br>
 
 
-**User Case # here** <br>
+**User Case 8: Social Event** <br>
 
 |Category| Description |
 | :------------- |:-------------:|
@@ -177,7 +177,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 #Profile
 **US 03.01.01 As a user, I want a profile with a unique username.** <br>
 
-**User Case #: Check Unique Name**
+**User Case 9: Check Unique Name**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -199,7 +199,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 **US 06.01.01 As a participant, I want to optionally attach my current location to a mood event.** <br>
 
 
-**User Case #: Add Current Location**
+**User Case 10: Add Current Location**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -220,7 +220,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 #Mood Following and Sharing
 **US 05.01.01 As a participant, I want to ask another participant to follow their most recent mood event.**<br>
 
-**Use Case : Follow mood event**
+**Use Case 11 : Follow mood event**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -240,7 +240,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 <br>
 
 **US 05.02.01 As a participant, I want to grant another participant permission to follow my most recent mood event.**<br>
-**Use Case : Handle Request Permissions**
+**Use Case 12: Handle Request Permissions**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -262,7 +262,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 
 
 **US 05.03.01 As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).**<br>
-**Use Case : Handle Following List**
+**Use Case 13: Handle Following List**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -288,7 +288,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 
 **US 05.06.01 As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.**
 
-
+**Use Case 14: Handle Filter Event**
 |Category| Description |
 | :------------- |:-------------|
 | Name      | Handle Filter Event
@@ -311,7 +311,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 **US 02.04.01
 As a participant, I want to be able to see a statistical information about a user's mood over time as a feature of a user's profile.
 
-**User Case # here** <br>
+**User Case 15: Statistical Event** <br>
 
 |Category| Description |
 | :------------- |:-------------:|
