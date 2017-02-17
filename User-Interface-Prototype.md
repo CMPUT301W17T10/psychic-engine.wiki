@@ -78,7 +78,7 @@ The mood view contains information about a single mood.  Each mood has a distinc
 * an image associated with the mood, and
 * the location where the mood was perceived.
 
-Swiping left changes the view to a [previous mood](#previous-mood), belonging to the same person, and swiping right changes the view to the [next mood](#next-mood), that is more recent.  Tapping on the username changes the view to the [followings profile](#followings-profile).
+Swiping left changes the view to a [previous mood](#previous-mood), belonging to the same person, and swiping right changes the view to the [next mood](#next-mood), that is more recent.  If the user is accessing the mood from the news feed, swiping down switches to previous moods in the feed, and swiping up switches to next moods in the feed.  Tapping on the username changes the view to the [followings profile](#followings-profile).  Tapping on the back icon at the bottom right returns the user to where the mood was initiated.  If the user swiped to another mood (current mood), the user is returned to the same initiator activity but the focus is on the current mood.  
 
 ####Previous Mood
 
@@ -106,6 +106,7 @@ The History tab displays information about all of the user's moods and the user 
 ###Create Mood
 
 ![CreateMood](http://i.imgur.com/U2wxHdn.png)
+
 The Create Mood view allows the user to create new moods.  The new mood will be added to the user's list of moods and will show up in the [recent tab](#users-profile) of the users profile.  Exiting the Create Mood View brings the user back to the [recent tab](#users-profile). 
 
 ###Edit Mood
