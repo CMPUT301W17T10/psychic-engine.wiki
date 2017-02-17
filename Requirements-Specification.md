@@ -108,7 +108,7 @@
 | Includes |
 | Extends |
 | Related Artifacts |
-
+<br>
 **US 02.02.01: As a participant, I want to express the reason why for a mood event using a photograph.** <br>
 
 
@@ -129,9 +129,8 @@
 | Includes |
 | Extends |
 | Related Artifacts |
-
-**US 02.03.01
-As a system administrator, I want the storage for each photographic image to be under 65536 bytes.** <br>
+<br>
+**US 02.03.01: As a system administrator, I want the storage for each photographic image to be under 65536 bytes.** <br>
 
 
 **Use Case 7: Photograph Storage Event** <br>
@@ -151,9 +150,9 @@ As a system administrator, I want the storage for each photographic image to be 
 | Includes |
 | Extends |
 | Related Artifacts |
+<br>
 
-**US 02.04.01
-As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.** <br>
+**US 02.04.01: As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.** <br>
 
 
 **Use Case 8: Social Event** <br>
@@ -173,9 +172,9 @@ As a participant, I want to specify the social situation for a mood event to be 
 | Includes |
 | Extends |
 | Related Artifacts |
-
+<br>
 #Profile
-**US 03.01.01 As a user, I want a profile with a unique username.** <br>
+**US 03.01.01: As a user, I want a profile with a unique username.** <br>
 
 **Use Case 9: Check Unique Name**
 
@@ -194,9 +193,9 @@ As a participant, I want to specify the social situation for a mood event to be 
 | Includes |
 | Extends |
 | Related Artifacts |
-
+<br>
 #Mood Following and Sharing
-**US 05.01.01 As a participant, I want to ask another participant to follow their most recent mood event.**<br>
+**US 05.01.01: As a participant, I want to ask another participant to follow their most recent mood event.**<br>
 
 **Use Case 10: Follow mood event**
 
@@ -217,7 +216,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 | Related Artifacts |
 <br>
 
-**US 05.02.01 As a participant, I want to grant another participant permission to follow my most recent mood event.**<br>
+**US 05.02.01: As a participant, I want to grant another participant permission to follow my most recent mood event.**<br>
 **Use Case 11: Handle Request Permissions**
 
 |Category| Description |
@@ -239,7 +238,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 
 
 
-**US 05.03.01 As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).**<br>
+**US 05.03.01: As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).**<br>
 **Use Case 12: Handle Following List**
 
 |Category| Description |
@@ -260,11 +259,11 @@ As a participant, I want to specify the social situation for a mood event to be 
 <br>
 
 
-**US 05.04.01 As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week.**
+**US 05.04.01: As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week.**
 
-**US 05.05.01 As a participant, I want to filter my mood following list to show only mood events with a particular emotional state.**
+**US 05.05.01: As a participant, I want to filter my mood following list to show only mood events with a particular emotional state.**
 
-**US 05.06.01 As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.**
+**US 05.06.01: As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.**
 
 **Use Case 13: Handle Filter Event**
 
@@ -286,7 +285,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 <br>
 
 #Geolocation and Maps
-**US 06.01.01 As a participant, I want to optionally attach my current location to a mood event.** <br>
+**US 06.01.01: As a participant, I want to optionally attach my current location to a mood event.** <br>
 
 
 **Use Case 14: Add Current Location**
@@ -297,9 +296,9 @@ As a participant, I want to specify the social situation for a mood event to be 
 | Participating Actors| Participant
 | Goals | Include the participant's location during a new mood event
 | Triggers | Participant would like to add their location during a new mood event
-| Pre-Condition | Participant is adding a new mood event
-| Post-Condition | Participant's current location is included to the mood event
-| Basic Flow | 1. Participant indicates that they would like to add an item <br> 2. System prompts participant to enter emotional state, optional trigger, optional social situation, and check mark box to optionally add their current location. <br> 3. Participant enters details and indicates that their current location should be added. <br> 4. System will save mood event details including location to their mood history.
+| Pre-Condition | Participant is currently adding a new mood event
+| Post-Condition | Participant's current location is included to the mood event that is added
+| Basic Flow | 1. Participant indicates that they would like to add an item <br> 2. System prompts participant to enter emotional state, optional trigger, optional social situation, and check mark box to optionally add their current location <br> 3. Participant enters details and indicates that their current location should be added <br> 4. System will save mood event details including location to their mood history and database
 | Alternate Flow |
 | Exceptions |
 | Qualities |
@@ -321,7 +320,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 | Pre-Condition | Mood history list contains mood events with locations
 | Post-Condition | Map of mood events with locations are displayed
 | Basic Flow | 1. Participant indicates that they would like to check their mood history list <br> 2. Participant adds filters to mood history list <br> 3. System displays map of mood events following the what is left after the filter 
-| Alternate Flow | 2. Participant does not add any filters <br> 2.1 System displays map of every mood event in the history with a location 
+| Alternate Flow | 2. Participant does not add any filters <br> 2.1 System displays map of every mood event in the history with a location
 | Exceptions |
 | Qualities |
 | Includes | Handle Filter Event
@@ -337,7 +336,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 | :------------- |:-------------|
 | Name| Mood Following Map
 | Participating Actors| Participant
-| Goals | Display map of mood events (emotional states and username) from the participants filtered mood following list that has a location.
+| Goals | Display map of mood events (emotional states and username) from the participants filtered mood following list that has a location
 | Triggers | Participant would like to view their mood following list
 | Pre-Condition | Mood following list contains mood events with locations
 | Post-Condition | Map of mood event details displayed to participant in according to the filtered list
@@ -366,14 +365,13 @@ As a participant, I want to specify the social situation for a mood event to be 
 | Alternate Flow |
 | Exceptions |
 | Qualities |
-| Includes | Handle Filter Event
+| Includes |
 | Extends |
 | Related Artifacts |
 <br>
 #"Wow" Factor
 
-**US 02.04.01
-As a participant, I want to be able to see a statistical information about a user's mood over time as a feature of a user's profile.
+**US 02.04.01: As a participant, I want to be able to see a statistical information about a user's mood over time as a feature of a user's profile.
 
 **Use Case 18: Statistical Event** <br>
 
@@ -397,7 +395,7 @@ As a participant, I want to be able to see a statistical information about a use
 
 #Offline Behavior
 
-**US 07.01.01 As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.**
+**US 07.01.01: As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.**
 
 **Use Case 19: Offline Sync Event**
 
