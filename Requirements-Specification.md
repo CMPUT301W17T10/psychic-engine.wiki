@@ -260,7 +260,7 @@ As a participant, I want to filter my mood history list to show only mood events
 
 **US 04.04.01: As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.**
 
-**Use Case 13: Filter by Reason
+**Use Case 13: Filter by Reason**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -429,7 +429,7 @@ As a participant, I want to filter my mood history list to show only mood events
 | Alternate Flow |
 | Exceptions |
 | Qualities |
-| Includes | Handle Filter Event, View Following List
+| Includes | Handle Filter Event <br> View Following List
 | Extends |
 | Related Artifacts |
 <br>
@@ -451,7 +451,7 @@ As a participant, I want to filter my mood history list to show only mood events
 | Exceptions |
 | Qualities |
 | Includes |
-| Extends |
+| Extends | Handle Filter Event
 | Related Artifacts |
 <br>
 #"Wow" Factor
@@ -462,13 +462,13 @@ As a participant, I want to filter my mood history list to show only mood events
 
 |Category| Description |
 | :------------- |:-------------|
-| Name      | Want to see statistical information about a user's mood
+| Name      | Statistical Event
 | Participating Actors| Participant
 | Goals | To be able to see statistical information about a user's mood between a time range on the user's profile
 | Triggers | Navigate to a statistical information tab on a user's profile
 | Pre-Condition | Have navigated to a user's profile
 | Post-Condition | Statistical information about profile is provided
-| Basic Flow | 1. User navigates to statistical information tab <br> 2. User is able to see statistcal information about the mood <br>
+| Basic Flow | 1. User navigates to statistical information tab <br> 2. User is able to see statistical information about the mood <br>
 | Alternate Flow | 
 | Exceptions |
 | Qualities |
@@ -478,7 +478,7 @@ As a participant, I want to filter my mood history list to show only mood events
 
 <br>
 
-#Offline Behavior
+**Offline Behavior**
 
 **US 07.01.01: As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.**
 
@@ -489,17 +489,16 @@ As a participant, I want to filter my mood history list to show only mood events
 | Name      | Offline Sync Event
 | Participating Actors| Participant
 | Goals | Sync offline changes to online
-| Triggers | Participant has made changes in offline mode.
-| Pre-Condition | 1. Participant must be Offline mode.
-| Post-Condition | Changes are synchronized when the device regains connectivity.
-| Basic Flow | 1. Participant Add/Delete/Edit a mood event while in offline mode. <br> 2. Device regains Connectivity. <br> 3. Changes made are synchronized.
-| Alternate Flow | 1. Participant makes no changes in offline mode. <br> 2. No changes will be synchronized when the device regains connectivity.
+| Triggers | Participant has made changes in offline mode
+| Pre-Condition | Participant must be offline mode
+| Post-Condition | Changes are synchronized when the device regains connectivity
+| Basic Flow | 1. Participant decides to add/delete/edit a mood event while in offline mode <br> 2. Device regains connectivity <br> 3. Changes made are synchronized
+| Alternate Flow |
 | Exceptions | 
 | Qualities |
 | Includes | 
-| Extends | Add Mood event, Delete Mood Event, View Mood Event, Edit Mood Event.
+| Extends | Add Mood Event, Delete Mood Event, View Mood Event, Edit Mood Event.
 | Related Artifacts |
-<br> 
 
 
 
