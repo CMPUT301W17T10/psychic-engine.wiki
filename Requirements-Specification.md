@@ -55,17 +55,16 @@
 | Participating Actors| Participant
 | Goals | Edit a mood event of the participant
 | Triggers | Participant indicates they would like to edit a mood event.
-| Pre-Condition | 1. Participant is currently on their own profile page 
+| Pre-Condition | Participant intends on editing a mood event in their mood history list
 | Post-Condition | The corresponding mood event has been edited to the participants specification.
 | Basic Flow | 1. Participant indicates which mood event they would like to edit <br> 2. Participant edits the details of the mood event to their specification <br> 3. System saves the mood event with the edits the participant has made.
 | Alternate Flow | 2. Participant edits the details of the mood event to their specification <br> 3. Participant indicates that they would like to discard their changes. <br> 4. System does not alter the mood event.
 | Exceptions | 
 | Qualities | 1. If the participant does not enter a change for the emotional state, the emotional state will remain unedited instead of being saved as a null emotional state. <br> 2. System will not allow an option for the participant to edit a mood event that is not on their profile 
-| Includes |
+| Includes | View Mood History
 | Extends |
 | Related Artifacts |
 <br>
-
 **US 01.06.01: As a participant I want to delete a given mood event of mine.** <br>
 
 **Use Case 4: Delete Mood Event**
