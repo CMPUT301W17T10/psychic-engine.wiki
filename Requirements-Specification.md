@@ -357,10 +357,10 @@
 | Name| Mood History Map
 | Participating Actors| Participant
 | Goals | Display map of mood events (emotional states) with locations from filtered mood history list
-| Triggers | Participant would like view the map of their mood history list
+| Triggers | Participant would like to view the map of their mood history list
 | Pre-Condition | Mood history list contains mood events with locations
 | Post-Condition | Map of mood events with locations are displayed
-| Basic Flow | 1. Participant indicates that they would like to check the map of their filtered mood history list <br> <br> 2. System displays map of mood events following the what is left after the filter 
+| Basic Flow | 1. Participant indicates that they would like to check the map of their filtered mood history list <br> 2. System displays map of mood events following the what is left after the filter 
 | Alternate Flow |
 | Exceptions |
 | Qualities |
