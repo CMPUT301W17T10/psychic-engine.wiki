@@ -216,7 +216,70 @@ As a participant, I want to specify the social situation for a mood event to be 
 | Includes | Add Mood Event
 | Extends |
 | Related Artifacts |
+<br>
+**US 06.02.01: As a participant, I want to see a map of the mood events (showing their emotional states) from my filtered mood history list (that have locations).** <br>
 
+
+**User Case #: Mood History Map**
+
+|Category| Description |
+| :------------- |:-------------|
+| Name| Mood History Map
+| Participating Actors| Participant
+| Goals | Display map of mood events with locations from filtered mood history list
+| Triggers | Participant would like view their mood history list
+| Pre-Condition | Mood history list contains mood events with locations
+| Post-Condition | Map of mood events with locations are displayed
+| Basic Flow | 1. Participant indicates that they would like to check their mood history list <br> 2. Participant adds filters to mood history list <br> 3. System displays map of mood events following the what is left after the filter 
+| Alternate Flow | 2. Participant does not add any filters <br> 2.1 System displays map of every mood event in the history with a location 
+| Exceptions |
+| Qualities |
+| Includes | Handle Filter Event
+| Extends |
+| Related Artifacts |
+<br>
+**US 06.03.01: As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).** <br>
+
+
+**User Case #: Mood Following Map**
+
+|Category| Description |
+| :------------- |:-------------|
+| Name| Mood Following Map
+| Participating Actors| Participant
+| Goals | Display map of mood events (emotional states and username) from the participants filtered mood following list that has a location.
+| Triggers | Participant would like to view their mood following list
+| Pre-Condition | Mood following list contains mood events with locations
+| Post-Condition | Map of mood event details displayed to participant in according to the filtered list
+| Basic Flow | 1. Participant indicates that they would like to view their following list <br> 2. System brings up view of the mood follow list<br> 3. Participant places any filters to the list to narrow results <br> 4. System will display a map that shows the mood event details in accordance to the filtered following list.
+| Alternate Flow | 3. Participant does not place any filters <br> 3.1 System displays a map of all mood event's details that contains a location
+| Exceptions |
+| Qualities |
+| Includes | Handle Filter Event
+| Extends |
+| Related Artifacts |
+<br>
+**US 06.04.01: As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location.** <br>
+
+
+**User Case #: Recent Nearby Map**
+
+|Category| Description |
+| :------------- |:-------------|
+| Name| Recent Nearby Map
+| Participating Actors| Participant
+| Goals | Display a map with recent mood events of every participant within 5km that has a location attached.
+| Triggers | Participant would like to view nearby mood events
+| Pre-Condition | Mood event with a location is within 5km of the participant
+| Post-Condition | Map is shown that displays all recent mood events with a location within 5km of the participant's current location
+| Basic Flow | 1. Participant indicates that they would like to view nearby mood events <br> 2. System displays the most recent mood events from other participants nearby the user within 5km.
+| Alternate Flow |
+| Exceptions |
+| Qualities |
+| Includes | Handle Filter Event
+| Extends |
+| Related Artifacts |
+<br>
 #Mood Following and Sharing
 **US 05.01.01 As a participant, I want to ask another participant to follow their most recent mood event.**<br>
 
