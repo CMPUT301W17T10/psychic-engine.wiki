@@ -194,6 +194,30 @@
 | Extends |
 | Related Artifacts |
 <br>
+
+#Mood History
+**US 04.03.01: As a participant I want to filter my mood history list to show only mood events wth a particular emotional state**
+
+**Use Case N: Filter by Emotional State**
+
+
+|Category| Description |
+| :------------- |:-------------|
+| Name      | Follow Mood Event
+| Participating Actors| Participant
+| Goals | Request to follow other participants.
+| Triggers | Participant searches profiles.
+| Pre-Condition | Participant knows who they are following. <br> Target profile must be valid. <br> The Follow button must be available and not "Cancel"
+| Post-Condition | Participant successfully requested to follow their target recipient.
+| Basic Flow | 1. Participant searches for their target profile. <br> 2. The target must have the option to follow available. <br> 3. After the user "follows" the request is sent and the button is replaced by "Cancel".
+| Alternate Flow | 4. User may cancel an existing request and the system retracts the request sent.
+| Exceptions | Participant's search returns no matching profiles.
+| Qualities | 
+| Includes | Search Event(?)
+| Extends |
+| Related Artifacts |
+<br>
+
 #Mood Following and Sharing
 **US 05.01.01: As a participant, I want to ask another participant to follow their most recent mood event.**<br>
 
