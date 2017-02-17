@@ -195,9 +195,10 @@
 <br>
 
 #Mood History
-US 04.01.01
-As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).<br>
---> User Case # here
+**US 04.01.01
+
+As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).**<br>
+**Use Case 10: View Mood History**
 
 |Category| Description |
 | :------------- |:-------------:|
@@ -216,9 +217,9 @@ As a participant, I want to view as a list my mood history, sorted by date and t
 | Related Artifacts |
 
 
-US 04.02.01
-As a participant, I want to filter my mood history list to show only mood events that occurred in the most recent week.<br>
---> User Case # here
+**US 04.02.01
+As a participant, I want to filter my mood history list to show only mood events that occurred in the most recent week.<br>**
+**Use Case 11: Filter Mood History**
 
 |Category| Description |
 | :------------- |:-------------:|
