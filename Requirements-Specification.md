@@ -195,6 +195,10 @@
 <br>
 
 #Mood History
+US 04.01.01
+As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).<br>
+--> User Case # here
+
 |Category| Description |
 | :------------- |:-------------:|
 | Name      | View Mood History
@@ -204,6 +208,27 @@
 | Pre-Condition | Have navigated to a user's profile
 | Post-Condition | Mood history is shown as a list, sorted by date in reverse chronological order
 | Basic Flow | 1. User navigates to history tab <br> 2. User is able to see sorted mood history
+| Alternate Flow |
+| Exceptions |
+| Qualities |
+| Includes |
+| Extends |
+| Related Artifacts |
+
+
+US 04.02.01
+As a participant, I want to filter my mood history list to show only mood events that occurred in the most recent week.<br>
+--> User Case # here
+
+|Category| Description |
+| :------------- |:-------------:|
+| Name      | Filter Mood History
+| Participating Actors| Participant
+| Goals | To view mood history as a list, showing only mood events that occured in the most recent week
+| Triggers | Navigating to a filter option
+| Pre-Condition | Have navigated to a user's profile and their history tab
+| Post-Condition | Mood history is filtered to show only mood events that occured in the most recent week
+| Basic Flow | 1. User navigates search option<br> 2. User filters by recent week<br> Filtered results are displayed
 | Alternate Flow |
 | Exceptions |
 | Qualities |
