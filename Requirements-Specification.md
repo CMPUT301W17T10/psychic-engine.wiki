@@ -195,9 +195,7 @@
 <br>
 
 #Mood History
-**US 04.01.01
-
-As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).**<br>
+**US 04.01.01: As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).**<br>
 **Use Case 10: View Mood History**
 
 |Category| Description |
@@ -241,7 +239,7 @@ As a participant, I want to filter my mood history list to show only mood events
 
 **US 04.03.01: As a participant I want to filter my mood history list to show only mood events with a particular emotional state**
 
-**Use Case N: Filter by Emotional State**
+**Use Case 12: Filter by Emotional State**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -262,7 +260,7 @@ As a participant, I want to filter my mood history list to show only mood events
 
 **US 04.04.01: As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.**
 
-**Use Case N+1: Filter by Reason Why
+**Use Case 13: Filter by Reason Why
 
 |Category| Description |
 | :------------- |:-------------|
@@ -284,7 +282,7 @@ As a participant, I want to filter my mood history list to show only mood events
 #Mood Following and Sharing
 **US 05.01.01: As a participant, I want to ask another participant to follow their most recent mood event.**<br>
 
-**Use Case 10: Follow mood event**
+**Use Case 14: Follow mood event**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -304,7 +302,7 @@ As a participant, I want to filter my mood history list to show only mood events
 <br>
 
 **US 05.02.01: As a participant, I want to grant another participant permission to follow my most recent mood event.**<br>
-**Use Case 11: Handle Request Permissions**
+**Use Case 15: Handle Request Permissions**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -326,7 +324,7 @@ As a participant, I want to filter my mood history list to show only mood events
 
 
 **US 05.03.01: As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).**<br>
-**Use Case 12: Handle Following List**
+**Use Case 16: Handle Following List**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -352,7 +350,7 @@ As a participant, I want to filter my mood history list to show only mood events
 
 **US 05.06.01: As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.**
 
-**Use Case 13: Handle Filter Event**
+**Use Case 17: Handle Filter Event**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -375,7 +373,7 @@ As a participant, I want to filter my mood history list to show only mood events
 **US 06.01.01: As a participant, I want to optionally attach my current location to a mood event.** <br>
 
 
-**Use Case 14: Add Current Location**
+**Use Case 18: Add Current Location**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -396,7 +394,7 @@ As a participant, I want to filter my mood history list to show only mood events
 **US 06.02.01: As a participant, I want to see a map of the mood events (showing their emotional states) from my filtered mood history list (that have locations).** <br>
 
 
-**User Case 15: Mood History Map**
+**User Case 19: Mood History Map**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -417,7 +415,7 @@ As a participant, I want to filter my mood history list to show only mood events
 **US 06.03.01: As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).** <br>
 
 
-**User Case 16: Mood Following Map**
+**User Case 20: Mood Following Map**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -438,7 +436,7 @@ As a participant, I want to filter my mood history list to show only mood events
 **US 06.04.01: As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location.** <br>
 
 
-**User Case 17: Recent Nearby Map**
+**User Case 21: Recent Nearby Map**
 
 |Category| Description |
 | :------------- |:-------------|
@@ -460,7 +458,7 @@ As a participant, I want to filter my mood history list to show only mood events
 
 **US 02.04.01: As a participant, I want to be able to see a statistical information about a user's mood over time as a feature of a user's profile.
 
-**Use Case 18: Statistical Event** <br>
+**Use Case 22: Statistical Event** <br>
 
 |Category| Description |
 | :------------- |:-------------|
@@ -484,7 +482,7 @@ As a participant, I want to filter my mood history list to show only mood events
 
 **US 07.01.01: As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.**
 
-**Use Case 19: Offline Sync Event**
+**Use Case 23: Offline Sync Event**
 
 |Category| Description |
 | :------------- |:-------------|
