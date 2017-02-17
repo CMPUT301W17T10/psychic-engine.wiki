@@ -18,21 +18,14 @@
 <br>
 
 **To be Completed by Part 5**
-
-Other details
-US 02.04.01
-Mood following 
-US 05.01.01
-US 05.02.01
-US 05.03.01
-US 05.04.01
-US 05.05.01
-US 05.06.01
-Geolocation and Maps
-US 06.01.01
-US 06.02.01
-US 06.03.01
-US 06.04.01
-Offline Behaviour
-US 07.01.01
-WOW factor
+|Use Case| Relevant User Stories |
+| :------------- |:-------------|
+|5. Expressing Reason Through Text|US 02.04.01
+|11. Follow Mood Event|US 05.01.01
+|12. Handle Request Permissions|US 05.02.01
+|13. Handle Following List|US 05.03.01
+|14. Handle Filter Event |US 05.04.01, US 05.05.01, US 05.06.01
+|10. Add Current Location|US 06.01.01
+|Finis the missing Geolocation UC|US 06.02.01, US 06.03.01, US 06.04.01
+|Offline behaviour Use case|US 07.01.01
+|15. Statistical Event|US ????
