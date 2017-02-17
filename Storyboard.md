@@ -34,7 +34,7 @@ From the recent tab of Cheese's profile, the user taps on the history tab to vie
 
 ![Imgur](http://i.imgur.com/xlaqSMM.png)
 
-From the main menu drop down on the top left, the user goes back to his news feed.  He now sees Cheeses' activity on there.  The user wonders if they are the only one procrastinating.  They click on the map icon.
+From the main menu drop down on the top left, the user goes back to his news feed.  They now sees Cheeses' activity on there.  The user wonders if they are the only one procrastinating.  They click on the map icon.
 
 ![Imgur](http://i.imgur.com/Tl3QFMi.png)
 
