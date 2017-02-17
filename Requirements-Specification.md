@@ -214,7 +214,6 @@
 
 
 
-#Mood History
 **US 04.03.01: As a participant I want to filter my mood history list to show only mood events with a particular emotional state**
 
 **Use Case N: Filter by Emotional State**
