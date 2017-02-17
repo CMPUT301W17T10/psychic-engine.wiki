@@ -196,6 +196,24 @@
 <br>
 
 #Mood History
+|Category| Description |
+| :------------- |:-------------:|
+| Name      | Sort Mood History
+| Participating Actors| Participant
+| Goals | To view mood history as a list, sorted by date, in reverse chronological order
+| Triggers | Navigate to history tab on a user's profile
+| Pre-Condition | Have navigated to a user's profile
+| Post-Condition | Mood history is shown as a list, sorted by date in reverse chronological order
+| Basic Flow | 1. User navigates to history tab <br> 2. User is able to see sorted mood history
+| Alternate Flow |
+| Exceptions |
+| Qualities |
+| Includes |
+| Extends |
+| Related Artifacts |
+
+
+
 **US 04.03.01: As a participant I want to filter my mood history list to show only mood events wth a particular emotional state**
 
 **Use Case N: Filter by Emotional State**
