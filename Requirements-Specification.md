@@ -289,6 +289,7 @@ As a participant, I want to specify the social situation for a mood event to be 
 **US 05.06.01 As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.**
 
 **Use Case 14: Handle Filter Event**
+
 |Category| Description |
 | :------------- |:-------------|
 | Name      | Handle Filter Event
