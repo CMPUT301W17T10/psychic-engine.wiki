@@ -16,3 +16,7 @@ Welcome to the psychic-engine wiki!
 4. [Release Planning](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Release-Planning)
 
 5. [Glossary and Information Sources](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Glossary-and-Information-Sources)
+
+**Project Part 3**
+
+1.[Object Orientated Analysis and Design](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Object-Oriented-Analysis-and-Design)
