@@ -19,4 +19,4 @@ Welcome to the psychic-engine wiki!
 
 **Project Part 3**
 
-1.[Object Orientated Analysis and Design](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Object-Oriented-Analysis-and-Design)
+1. [Object Orientated Analysis and Design](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Object-Oriented-Analysis-and-Design)
