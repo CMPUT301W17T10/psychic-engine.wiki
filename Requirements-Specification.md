@@ -121,9 +121,9 @@
 | Triggers | Navigating to 'Browse' and selecting a photograph
 | Pre-Condition | Have navigated to a page when editing or adding your mood event. Must have a photograph saved on phone. Photograph must not be larger than 65536 bytes
 | Post-Condition | Photograph is valid and ready to be set as photographic mood
-| Basic Flow | 1. Participant navigates to 'browse' <br> 2. Participant selects picture from file explorer <br> 3. System validates picture under constraints 4. System replaces the 'browse' position with the file name of the picture and a (x)
+| Basic Flow | 1. Participant navigates to 'browse' <br> 2. Participant selects picture from file explorer <br> 3. System validates picture under constraints <br> 4. System replaces the 'browse' position with the file name of the picture and a (x)
 | Alternate Flow | 2. Participant decides to go back <br> 2.1 System returns to add/edit mood event with no picture selected <br> 4.1 Participant would intends to cancel photo request <br> 4.2 Participant presses the (x) by the filename <br> 4.3 System clears file name and (x) and replaces with 'browse'
-| Exceptions | 
+| Exceptions | 3. System detects picture size is greater than 65536 bytes <br> 3.1 Restrict choice and pop up an error message displaying that the picture is greater than 65536 bytes 3.2 Participant is returned to file explorer to pick a picture again
 | Qualities | Participant would be able to only select image files of various formats from the file explorer
 | Includes | Add Mood Event <br> Edit Mood Event
 | Extends |
@@ -199,7 +199,7 @@
 **Use Case 10: View Mood History**
 
 |Category| Description |
-| :------------- |:-------------:|
+| :------------- |:-------------|
 | Name      | View Mood History
 | Participating Actors| Participant
 | Goals | To view mood history as a list, sorted by date, in reverse chronological order
@@ -209,7 +209,7 @@
 | Basic Flow | 1. Participant navigates to history tab <br> 2. Participant is able to see mood history list that is sorted by date, in reverse chronological order
 | Alternate Flow |
 | Exceptions |
-| Qualities |
+| Qualities | 1. System will not attempt to sort the mood history list if the length of the list is less than 1, preventing any unnecessary procedures done and errors made (sorting empty lists)
 | Includes |
 | Extends |
 | Related Artifacts |
@@ -220,7 +220,7 @@ As a participant, I want to filter my mood history list to show only mood events
 **Use Case 11: Filter Mood History**
 
 |Category| Description |
-| :------------- |:-------------:|
+| :------------- |:-------------|
 | Name      | Filter Mood History
 | Participating Actors| Participant
 | Goals | To view mood history as a list, showing only mood events that occurred in the most recent week
