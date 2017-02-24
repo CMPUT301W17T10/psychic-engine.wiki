@@ -2,7 +2,7 @@ User signs up to the system with the username Hamburger.
 
 ![login](http://i.imgur.com/c8hWRW6.png)
 
-After logging in, the user is brought to his news feed which is currently empty because the user isn't following anyone.  User follows the instructions and taps on the "here" link to begin searching for their friends. 
+After logging in, the user is brought to their news feed which is currently empty because the user isn't following anyone.  User follows the instructions and taps on the "here" link to begin searching for their friends. 
 
 ![Imgur](http://i.imgur.com/tANs9Kl.png)
 
@@ -34,7 +34,7 @@ From the recent tab of Cheese's profile, the user taps on the history tab to vie
 
 ![Imgur](http://i.imgur.com/xlaqSMM.png)
 
-From the main menu drop down on the top left, the user goes back to his news feed.  They now sees Cheeses' activity on there.  The user wonders if they are the only one procrastinating.  They click on the map icon.
+From the main menu drop down on the top left, the user goes back to their news feed.  They now sees Cheeses' activity on there.  The user wonders if they are the only one procrastinating.  They click on the map icon.
 
 ![Imgur](http://i.imgur.com/Tl3QFMi.png)
 
