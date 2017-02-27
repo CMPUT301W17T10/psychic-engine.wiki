@@ -13,10 +13,10 @@ This is the login screen when the user launches the application.  To authenticat
 
 User is presented with this view when they log in.  This view represents the activity of the people the user is following.  The chart and list icons on the top left are for displaying moods in chart view and [list view](#users-feed-list-view), respectively.  Anywhere in the application, the user can return to the feed from the drop down menu in the top left.  The person icon with a plus brings the user to the [search](#search) menu, where they can search for people to follow.  If the user clicks on any of the moods, a [dialog box](#dialog-box) with the moods information appears.  There is a link inside the dialog box, where the user can access the [mood view](#mood-view) belonging to the person that created the mood.  Clicking on the map icon brings the user to the [map view](#users-feed-map-view).  The search bar allows the user to  filter by:
 
-* the mood (i.e. by typing ?happy or using predefined search categories/settings (not shown in UI))
-* the trigger (i.e. #exam or using predefined search categories/settings (not shown in UI))
-* the social environment (i.e. >alone or using predefined search categories/settings (not shown in UI))
-* the location (i.e. @edmonton or using predefined search categories/settings (not shown in UI))
+* the mood (i.e. by typing ?happy or using the advanced search menu (not shown in prototype))
+* the trigger (i.e. #exam or using the advanced search menu (not shown in prototype))
+* the social environment (i.e. >alone or using the advanced search menu (not shown in prototype)))
+* the location (i.e. @edmonton or using the advanced search menu (not shown in prototype)))
 * the location range (there will be advanced search menu for this)
 * the time range (there will be advanced search menu for this) 
 * forward or reverse chronological order (there will be advanced search menu for this)
