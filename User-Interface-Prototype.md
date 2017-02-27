@@ -23,7 +23,7 @@ User is presented with this view when they log in.  This view represents the act
 
 There are two icons inside the map view in the bottom right corner.  Toggling the left icon on lets the user view the moods of everyone (including the people the user isn't following) within a 5km radius of the user. Toggling the right icon on brings up dialog boxes that includes information about the mood.  If the dialog box is hidden/overload by another dialog box, the user can tap on the box or the mood icon to bring it to the front.  
 
-![FeedMapViewIcons](http://i.imgur.com/upPcsIc.png)
+![FeedMapViewIcons](http://i.imgur.com/TDgtnYP.png)
 
 ####Dialog box
 
