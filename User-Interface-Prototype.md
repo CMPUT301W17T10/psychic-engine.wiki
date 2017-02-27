@@ -151,3 +151,6 @@ There will be a toast on the screen if someone requests to follow the user.  Tap
 
 Notes:
 * emoticons will eventually have different faces
+
+Citation:
+Images taken from: http://imgur.com/gallery/LdQtb
