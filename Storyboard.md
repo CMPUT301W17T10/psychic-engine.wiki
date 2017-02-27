@@ -40,5 +40,8 @@ From the main menu drop down on the top left, the user goes back to their news f
 
 From the map view, the user taps the bottom two icons, which display all moods within a 5km range and displays mood info for participants that the user is following.  The user sees that there are three other participants within a 5km radius who are also feeling ashamed.
 
-![Imgur](http://i.imgur.com/SSYCUOt.png)
+![Imgur](http://i.imgur.com/yizntyz.png)
+
+Citation:
+* Images taken from: http://imgur.com/gallery/LdQtb
 
