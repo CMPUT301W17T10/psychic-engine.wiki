@@ -153,4 +153,5 @@ Notes:
 * emoticons will eventually have different faces
 
 Citation:
-Images taken from: http://imgur.com/gallery/LdQtb
+* Images taken from: http://imgur.com/gallery/LdQtb
+
