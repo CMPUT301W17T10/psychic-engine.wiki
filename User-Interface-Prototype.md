@@ -11,7 +11,16 @@ This is the login screen when the user launches the application.  To authenticat
 
 ![UsersFeedChartView](http://i.imgur.com/tgTZUNC.png)
 
-User is presented with this view when they log in.  This view represents the activity of the people the user is following.  The chart and list icons on the top left are for displaying moods in chart view and [list view](#users-feed-list-view), respectively.  Anywhere in the application, the user can return to the feed from the drop down menu in the top left.  The person icon with a plus brings the user to the [search](#search) menu, where they can search for people to follow.  If the user clicks on any of the moods, a [dialog box](#dialog-box) with the moods information appears.  There is a link inside the dialog box, where the user can access the [mood view](#mood-view) belonging to the person that created the mood.  Clicking on the map icon brings the user to the [map view](#users-feed-map-view). 
+User is presented with this view when they log in.  This view represents the activity of the people the user is following.  The chart and list icons on the top left are for displaying moods in chart view and [list view](#users-feed-list-view), respectively.  Anywhere in the application, the user can return to the feed from the drop down menu in the top left.  The person icon with a plus brings the user to the [search](#search) menu, where they can search for people to follow.  If the user clicks on any of the moods, a [dialog box](#dialog-box) with the moods information appears.  There is a link inside the dialog box, where the user can access the [mood view](#mood-view) belonging to the person that created the mood.  Clicking on the map icon brings the user to the [map view](#users-feed-map-view).  The search bar allows the user to  filter by:
+
+* the mood (i.e. by typing ?happy or using predefined search categories/settings (not shown in UI))
+* the trigger (i.e. #exam or using predefined search categories/settings (not shown in UI))
+* the social environment (i.e. >alone or using predefined search categories/settings (not shown in UI))
+* the location (i.e. @edmonton or using predefined search categories/settings (not shown in UI))
+* the location range (there will be advanced search menu for this)
+* the time range (there will be advanced search menu for this) 
+* forward or reverse chronological order (there will be advanced search menu for this)
+* by default moods are shown in reverse chronological order and all moods are displayed 
 
 ####Users Feed List View
 
@@ -45,17 +54,7 @@ This is a profile of one of the people the user is following.  The Recent tab di
 ![FollowingListView](http://i.imgur.com/ioPLyGj.png)
 ![FollowingMapView](http://i.imgur.com/XQzdZe8.png)
 
-The History tab displays a record of all of the users moods.  The records can be viewed in grid or list view by pressing on the icons in the top left.  Additionally, displayed moods can be filtered using the search function.  There will be advanced search options (or keywords prefixed by symbols representing the type of search) where the user can filter by:
-* the mood 
-* the trigger
-* the social environment
-* the location
-* the location range 
-* the time range
-* forward or reverse chronological order
-* by default moods are shown in reverse chronological order and all moods are displayed 
-
-The map icon allows the user to view moods that have geolocation information.  Likewise, the user can use the search feature to filter moods.  Toggling the dialog icon on at the bottom right will display info about moods on the map. 
+The History tab displays a record of all of the users moods.  The records can be viewed in grid or list view by pressing on the icons in the top left.  Additionally, displayed moods can be filtered using the search function.  The map icon allows the user to view moods that have geolocation information.  Likewise, the user can use the search feature to filter moods.  Toggling the dialog icon on at the bottom right will display info about moods on the map. 
 
 ####Summary tab
 
