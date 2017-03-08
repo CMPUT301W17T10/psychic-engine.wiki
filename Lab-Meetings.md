@@ -69,3 +69,52 @@ Next Steps
 * its alright to leave some things ambiguous and clarify with the client
 * reduce complexity where you can (i.e. single login) as long as you fulfill requirements
 
+___
+
+
+**Mar. 7**
+
+Attendance
+* Conner, Alex, Jordi, Pierre, Jennifer
+
+Discussing Progress
+* Temporarily using arraylist and Json to store participants
+* solution - use singleton to do it instead
+* singleton that has set and get participant list methods
+* potentially other methods
+* still need Json to sterilize data to store it on disk
+* aside: primitives (i.e. string) are passed by value, objects (i.e. String) passed by reference
+* look up different ways to pass things between activities
+* another way is to do MVC pattern (underlying arraylist is the model)
+* cite stack-overflow 
+* ken's mvc slides 
+* split workload between part 4 and part 5 evenly
+* everything in part 4 prototype has to be working to get marks
+* look at part 4 rubric
+* save singleton to device disk 
+* first sign up may not want to allow offline
+* handle some random cases 
+* should be able to filter moods offline
+
+Next Steps
+* q/a
+* can ask customer for wants
+* does location require a network connection?  we can save location offline 
+* but mapping technology could be different (a lot are online only)
+* open street maps (osm) might be easier than google maps
+* but google has implemented offline maps
+* in android can probably cache/download maps offline
+* try creating a random activity to test these things 
+* look at what native libraries are available for android
+* the git files we've been having trouble with may be specific to each android studio 
+* open up the files to see, ask google if i can ignore it
+
+Individual Tasks
+* Alex login
+* Jennifer create and edit activity
+* Jordi user profile recent tab
+* Hussain user history list view (not grid) and filter
+* Pierre photographs
+
+
+___
