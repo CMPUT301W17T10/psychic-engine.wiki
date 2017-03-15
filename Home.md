@@ -1,6 +1,5 @@
 Welcome to the psychic-engine wiki! <br>
-**References** <br>
-https://github.com/CMPUT301W17T10/psychic-engine/wiki/References <br>
+[References](https://github.com/CMPUT301W17T10/psychic-engine/wiki/References) <br>
 **Group Meetings**
 
 * [Lab Meetings](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Lab-Meetings)
