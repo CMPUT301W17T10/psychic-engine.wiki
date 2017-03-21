@@ -134,17 +134,17 @@ Individual Tasks
 Requirements and Concerns
 * discussed individual contributions
 * create references page in wiki i.e. google maps tutorial by author
-
-Demo
-* could do lossy compression for images inside app (jpeg) instead of cropping
-* for next weeks demo, have data in the app ahead of time (i.e. moods to show different filters)
-* some bugs with filter by mood and persistency
 * deleting moods - could do long pressing on a mood in list activity and delete/edit from there
 * use singleton to transfer data between activities (the alternative is serialization - cumbersome), mvc elsewhere.  every where else always storing data back into model
 * mvc observer/observable for asynchronous stuff i.e. network access 
 * can do both filtering by algorithms in our code (so offline filtering of existing data) and through elastic search or if only through elastic search need to tell the user why it cant filter offline (offline)
 * were using an older server version of elastic search (make sure reading appropriate documentation)
 * not necessary to filter inside the map, launch the map after filtering
+
+Demo
+* could do lossy compression for images inside app (jpeg) instead of cropping
+* for next weeks demo, have data in the app ahead of time (i.e. moods to show different filters)
+* some bugs with filter by mood and persistency
 
 Next Steps
 * part 5
