@@ -171,5 +171,6 @@ Next Steps
 * Jordi followers and following
 * Hussain online/offline activity (updated)
 * Jennifer summary statistics/wow factor
-
+* each person does the related unit/intent testing for their tasks
+* have to present app
 
