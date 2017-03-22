@@ -173,4 +173,5 @@ Next Steps
 * Jennifer summary statistics/wow factor
 * each person does the related unit/intent testing for their tasks
 * have to present app
+* changing disgust's color to be brown
 
