@@ -150,3 +150,26 @@ Next Steps
 * part 5
 * have data prepared for next weeks demo
 
+___
+
+**Mar. 21**
+
+Attendance
+* Everyone
+
+Requirements and Concerns
+* discussed what we did last week
+* Can talk to Ian for more in depth info on elastic search
+* If using google maps, install maps only not the entire ecosystem 
+* OSM is easier (https://github.com/SRomansky/osmdroidLab8)
+* Emoticons need colors (user story)
+* OSM droid change marker icon
+
+Next Steps
+* Alex elastic search, drawing icons
+* Pierre geolocation
+* Jordi followers and following
+* Hussain online/offline activity (updated)
+* Jennifer summary statistics/wow factor
+
+
