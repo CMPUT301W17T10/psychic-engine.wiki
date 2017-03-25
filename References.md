@@ -2,7 +2,7 @@
 [JEST Structure](https://www.elastic.co/blog/found-java-clients-for-elasticsearch) <br>
 [JEST code](https://github.com/searchbox-io/Jest/tree/master/jest) <br>
 [Elasticsearch Interaction](https://www.digitalocean.com/community/tutorials/how-to-interact-with-data-in-elasticsearch-using-crud-operations) <br>
-
+[Delete index](https://github.com/searchbox-io/Jest/blob/master/jest/src/test/java/io/searchbox/core/DeleteIntegrationTest.java) <br>
 
 ## 3rd Party Code
 
