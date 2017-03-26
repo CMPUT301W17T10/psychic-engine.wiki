@@ -3,6 +3,7 @@
 [JEST code](https://github.com/searchbox-io/Jest/tree/master/jest) <br>
 [Elasticsearch Interaction](https://www.digitalocean.com/community/tutorials/how-to-interact-with-data-in-elasticsearch-using-crud-operations) <br>
 [Delete index](https://github.com/searchbox-io/Jest/blob/master/jest/src/test/java/io/searchbox/core/DeleteIntegrationTest.java) <br>
+[osmdroid How to](https://github.com/osmdroid/osmdroid/wiki/How-to-use-the-osmdroid-library) <br>
 
 ## 3rd Party Code
 
