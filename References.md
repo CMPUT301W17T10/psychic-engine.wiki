@@ -5,6 +5,7 @@
 [Delete index](https://github.com/searchbox-io/Jest/blob/master/jest/src/test/java/io/searchbox/core/DeleteIntegrationTest.java) <br>
 [osmdroid How to](https://github.com/osmdroid/osmdroid/wiki/How-to-use-the-osmdroid-library) <br>
 [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) <br>
+[Material Design](https://material.io/guidelines/style/color.html#color-color-palette) <br>
 
 ## 3rd Party Code
 
