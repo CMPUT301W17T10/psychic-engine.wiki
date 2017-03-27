@@ -6,6 +6,7 @@
 [osmdroid How to](https://github.com/osmdroid/osmdroid/wiki/How-to-use-the-osmdroid-library) <br>
 [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) <br>
 [Material Design](https://material.io/guidelines/style/color.html#color-color-palette) <br>
+[Android Location Strategies](https://developer.android.com/guide/topics/location/strategies.html) <br>
 
 ## 3rd Party Code
 
