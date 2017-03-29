@@ -175,3 +175,24 @@ Next Steps
 * have to present app
 * changing disgust's color to be brown
 
+___
+
+**Mar. 28**
+
+Attendance
+* Everyone
+
+* Discussed what we did last week
+
+Requirements and Concerns
+* q/a with marking rubric
+* video is 5 mins, can't be used for demo, requires voice over
+* should show off the good stuff 
+* presentation is 10 minutes, next Tuesday
+* couple of mins at the end for the question 
+* participate in questions for other groups
+* all TAs + prof will be grading for average mark
+* can use laptop/lab computer 
+* if you have apk built, can launch the emulator without android studio
+* repeat info, say what you're doing, where you're at, etc.
+* individual marks will be determined by this stuff
