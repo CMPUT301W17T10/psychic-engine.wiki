@@ -1,0 +1,1 @@
+Here is the procedure that was followed in the video to demonstrate all the functionalities that were required <br>
