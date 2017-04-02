@@ -1,6 +1,6 @@
 Welcome to the psychic-engine wiki! <br>
 
-
+[Video](https://github.com/CMPUT301W17T10/psychic-engine/wiki/Video) <br>
 [References](https://github.com/CMPUT301W17T10/psychic-engine/wiki/References) <br>
 
 
