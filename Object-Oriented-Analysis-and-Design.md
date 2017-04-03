@@ -4,4 +4,4 @@ Right click on the image and select "Open image in new tab" for a higher resolut
 
 [Psychic engine UML](http://i.imgur.com/z0T9z6f.png) Outdated
 
-[FINAL_UML_UPDATED](http://imgur.com/a/g6Ula)
+[FINAL UML UPDATED](http://imgur.com/a/g6Ula)
