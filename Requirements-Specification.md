@@ -11,16 +11,16 @@
 | :------------- |:-------------|
 | Name      | Add Mood Event
 | Participating Actors| Participant
-| Goals | Add a mood event to the participant's mood history
+| Goals | Add a mood event to the participant's mood list
 | Triggers | Participant has a mood they would like to add
 | Pre-Condition | Participant knows their emotional state
-| Post-Condition | Mood event is added to mood history with current date and time, required emotional state, optional trigger, optional location and optional social situation. Consistent emoticons and colors depicts and distinguishes the emotional state.
-| Basic Flow | 1. Participant indicates they would like to add a mood event <br> 2. System prompts participant to enter emotional state, trigger and social situation <br> 3. Participant enters emotional state <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state
-| Alternate Flow | 3. Participant enters emotional state and any combination of optional fields <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state as well as optional details <br> 
-| Exceptions | 3. Participant does not enter an emotional state <br> 3.1 System prompts participant to enter emotional state <br> 3.2 Participant enters emotional state <br> 3.3 System saves mood event <br> 4. System will not save mood event <br> 4.1 System throws error to participant
-| Qualities |
+| Post-Condition | Mood event is added to mood history with current date and time, required emotional state, optional trigger (photo or text), optional location and optional social situation. Consistent emoticons and colors depicts and distinguishes the emotional state.
+| Basic Flow | 1. Participant indicates they would like to add a mood event <br> 2. System prompts participant to select an emotional state, trigger and social situation <br> 3. Participant enters emotional state <br> 4. System saves mood event to participants mood list and server with corresponding emoticon and color depicting and distinguishing the emotional state <br> 5. System directs participant back to "My Profile", showing their new mood event was their corresponding emoticon and color background.
+| Alternate Flow | 3. Participant enters emotional state and any combination of optional fields (location/picture etc.) <br> 4. System saves mood event to mood history with corresponding emoticon and color depicting and distinguishing the emotional state as well as optional details <br> 
+| Exceptions | 3.00 Participant does not enter an emotional state <br> 3.01 System prompts participant to enter emotional state <br> 3.02 Participant enters emotional state <br> 3.03 System saves mood event <br><br> 3.10 Participant submits a picture that is too large <br> 3.11 System notifies participant that picture size is too large <br> 3.12 System saves the mood event without a picture <br><br> 4.0 System will not save mood event <br> 4.1 System throws error to participant
+| Qualities | 1. You are able to add a mood event without an internet connection.
 | Includes |
-| Extends |
+| Extends | Offline Sync Event
 | Related Artifacts |
 <br>
 
@@ -33,15 +33,15 @@
 | Name      | View Mood Event
 | Participating Actors| Participant
 | Goals | View a mood event and its details
-| Triggers | Participant has a mood they would like to view
+| Triggers | Participant has a mood event they would like to view
 | Pre-Condition | 1. Participant knows which mood event they would like to view <br> 2. Participant is currently on a page that has a selection of mood events to view
 | Post-Condition | The corresponding mood event details is displayed to the participant.
-| Basic Flow | 1. Participant enters which mood event they would like to view <br> 2. System displays the corresponding mood view to the participant <br> 
+| Basic Flow | 1. Participant clicks which mood event they would like to view <br> 2. System displays the corresponding mood event with its details to the participant <br> 
 | Alternate Flow | 
 | Exceptions | 
 | Qualities |
-| Includes |View Mood History <br> View Following List
-| Extends |
+| Includes | View Mood History <br> View Mood Following List
+| Extends | Offline Sync Event
 | Related Artifacts |
 <br>
 
@@ -56,11 +56,11 @@
 | Goals | Edit a mood event of the participant
 | Triggers | Participant indicates they would like to edit a mood event.
 | Pre-Condition | Participant intends on editing a mood event in their mood history list
-| Post-Condition | The corresponding mood event has been edited to the participants specification.
-| Basic Flow | 1. Participant indicates which mood event they would like to edit <br> 2. Participant edits the details of the mood event to their specification <br> 3. System saves the mood event with the edits the participant has made.
-| Alternate Flow | 2. Participant edits the details of the mood event to their specification <br> 3. Participant indicates that they would like to discard their changes. <br> 4. System does not alter the mood event.
-| Exceptions | 
-| Qualities | 1. If the participant does not enter a change for the emotional state, the emotional state will remain unedited instead of being saved as a null emotional state. <br> 2. System will not allow an option for the participant to edit a mood event that is not on their profile 
+| Post-Condition | The corresponding mood event has been edited to the participant's specification.
+| Basic Flow | 1. Participant long clicks which mood event they would like to edit and press to edit <br> 2. Participant edits the details of the mood event to their specification <br> 3. System saves the mood event with the edits the participant has made along with the current date.
+| Alternate Flow | 2. Participant edits the details of the mood event to their specification <br> 3. Participant indicates that they would like to cancel their changes. <br> 4. System does not alter the mood event.
+| Exceptions | 2.0 Upon detail entry with a picture that is too big <br> 2.1 System allows edit but with no picture set in place 
+| Qualities | 1. If the participant does not enter a change for the emotional state, the emotional state will remain unedited instead of being saved as a null emotional state <br> 2. System will not allow an option for the participant to edit a mood event that is not on their profile <br> 3. Able to configure your mood event without the need of an online connection
 | Includes | View Mood History
 | Extends |
 | Related Artifacts |
@@ -76,19 +76,18 @@
 | Goals | Delete a mood event of the participant
 | Triggers | Participant indicates they would like to delete a mood event.
 | Pre-Condition | Participant is currently on their mood history
-| Post-Condition | 1. The corresponding mood event has been deleted. <br> 2. The corresponding mood event is removed from the mood history of the participant. 
-| Basic Flow | 1. Participant indicates which mood event they would like to delete <br> 2. System asks the participant to confirm the deletion <br> 3. Participant indicates they would like to confirm <br> 4. System deletes the corresponding mood event and updates list
-| Alternate Flow | 3. Participant indicates they wish to cancel <br> 4. System does not delete the mood event.
-| Exceptions | 
-| Qualities | 1. System will not allow an option for the participant to delete a mood event that is not on their profile 
+| Post-Condition | 1. The corresponding mood event is deleted
+| Basic Flow | 1. Participant long clicks which mood event they would like to delete <br> 2. Participant clicks on delete amongst their options <br> 3. System deletes the corresponding mood event and updates list
+| Alternate Flow |
+| Exceptions |
+| Qualities | 1. System will not allow an option for the participant to delete a mood event that is not on their profile <br> 2. Able to delete mood event without the need of an internet connection
 | Includes | View Mood History
-| Extends |
+| Extends | Offline Sync Event
 | Related Artifacts |
 <br>
 
 #Other Details
 **US 02.01.01: As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).** <br>
-
 
 **Use Case 5: Reason by Text** <br>
 
@@ -99,11 +98,11 @@
 | Goals | To describe mood event using a brief textual explanation
 | Triggers | Navigating to textbox when adding or editing mood event
 | Pre-Condition | Have navigated to a page where you are customizing and creating your mood. Description must not be more than 20 characters or 3 words
-| Post-Condition | Description of mood event is within constraints and ready to be set as textual mood
+| Post-Condition | Description of mood event is within constraints when mood event is created
 | Basic Flow | 1. Participant navigates to text box when adding or editing a mood event <br> 2. System prompts participant to enter no more than 3 words or 20 characters for mood event reason <br> 3. Participant enters reason for mood event under the constraints <br> 4. System validates text request
 | Alternate Flow |
 | Exceptions | 3. Participant enters more than 3 words and/or more than 20 characters <br> 3.1 Participant attempts to confirm text entry for mood event <br> 3.2 System rejects text request <br> 3.3 System returns to step 2
-| Qualities |
+| Qualities | 1. Text box is already restricted to 20 characters
 | Includes | Add Mood Event <br> Edit Mood Event
 | Extends |
 | Related Artifacts |
@@ -324,11 +323,11 @@ As a participant, I want to filter my mood history list to show only mood events
 
 
 **US 05.03.01: As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).**<br>
-**Use Case 16: View Following List**
+**Use Case 16: View Mood Following List**
 
 |Category| Description |
 | :------------- |:-------------|
-| Name      | View Following List
+| Name      | View Mood Following List
 | Participating Actors| Participant
 | Goals | View in reverse chronological order the list of mood events of the participants that the user has been granted to follow
 | Triggers | Participant wants to view the list of mood events of profiles the user is following
@@ -429,7 +428,7 @@ As a participant, I want to filter my mood history list to show only mood events
 | Alternate Flow |
 | Exceptions |
 | Qualities |
-| Includes | Handle Filter Event <br> View Following List
+| Includes | Handle Filter Event <br> View Mood Following List
 | Extends |
 | Related Artifacts |
 <br>
