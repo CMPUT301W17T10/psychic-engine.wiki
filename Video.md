@@ -1,3 +1,10 @@
+
+
+https://youtu.be/MPyyO0JlZvE
+
+
+
+
 Here is the procedure that was followed in the video to demonstrate all the functionalities that were required <br>
 
 A clean elastic server is assumed and lower case spelling is required. Upon successful execution of manipulation of the mood event or participant (following/follower), display in RESTclient the results. Also including the clean reset prior, after the reset, a participant named "someone" and "random" will have mood events with locations stored (at least 1 mood event with no location). Ensure these locations are nearby with the emulator GPS settings. We have another participant named "yourex" that is already requesting you to follow. "yourex" will have mood events as well (some with locations and some without), with some reasons.
