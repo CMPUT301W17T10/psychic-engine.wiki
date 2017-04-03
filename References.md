@@ -7,6 +7,7 @@
 [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) <br>
 [Material Design](https://material.io/guidelines/style/color.html#color-color-palette) <br>
 [Android Location Strategies](https://developer.android.com/guide/topics/location/strategies.html) <br>
+[Icon pack by Icons8](https://icons8.com) <br>
 
 ## 3rd Party Code
 
