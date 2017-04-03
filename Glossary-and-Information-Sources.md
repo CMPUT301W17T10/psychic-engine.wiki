@@ -7,7 +7,7 @@
 |Mood event|A mood event refers to a specific instance in which a participant has felt a certain way as a result of an emotional trigger. This event is cataloged in the mood history.
 |Mood history|A list of mood events that correspond to a specific participant
 
-#License
+### License
 
 MIT License
 
