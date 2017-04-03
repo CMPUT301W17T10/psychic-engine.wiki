@@ -1,5 +1,7 @@
-![UML](http://imgur.com/a/gTdDN)
+![UML](http://imgur.com/a/g6Ula)
 
 Right click on the image and select "Open image in new tab" for a higher resolution image or visit the link below
 
 [Psychic engine UML](http://i.imgur.com/z0T9z6f.png)
+
+[UPDATED](http://imgur.com/a/g6Ula)
