@@ -1,4 +1,4 @@
-![UML](http://i.imgur.com/z0T9z6f.png)
+![UML](http://imgur.com/a/gTdDN)
 
 Right click on the image and select "Open image in new tab" for a higher resolution image or visit the link below
 
