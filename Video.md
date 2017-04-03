@@ -2,6 +2,30 @@ Here is the procedure that was followed in the video to demonstrate all the func
 
 A clean elastic server is assumed and lower case spelling is required. Upon successful execution of manipulation of the mood event or participant (following/follower), display in RESTclient the results. Also including the clean reset prior, after the reset, a participant named "someone" and "random" will have mood events with locations stored (at least 1 mood event with no location). Ensure these locations are nearby with the emulator GPS settings. We have another participant named "yourex" that is already requesting you to follow. "yourex" will have mood events as well (some with locations and some without), with some reasons.
 
+### HOW TO CHECK OFFLINE BEHAVIOR
+
+## Requirements: You need to have two RESTclients opened. Both are on the 'POST' option <br>
+First RESTclient has the URL with http://cmput301.softwareprocess.es:8080/cmput301w17t10/moodevent/_search <br>
+<br>
+Text Body should have the query: <br> <br>
+# {"query":{"match": {"moodOwner":"alex"}}} <br>
+<br>
+Second RESTclient has the URL with http://cmput301.softwareprocess.es:8080/cmput301w17t10/participant/_search <br>
+
+Text Body should have the query: <br><br>
+# {"query":{"match": {"login":"alex"}}}
+
+Steps:
+1. Upon deactivating your data connection in your emulator (after logging in), send request for participant and moodevent windows to show that: <br> a. "alex" is stored with no mood events <br> b. there are no mood events with "alex" as the owner <br><br>
+2. Add all of your mood events locally <br><br>
+3. Send request again for participant and moodevent. Show the same conditions <br><br>
+4. Activate data connection again <br><br>
+5. Note that it is syncing to the server and send requests again. Show that: <br>
+a. Participant has stored mood events under the participant search<br>
+b. Mood events with the mood owner of "alex" are stored as well<br><br>
+6. Dont touch anything else after and continue <br><br>
+
+### MAIN PROCEDURES -----------------------------------------------------
 ### 1. Attempt to sign up as "alex" <br>
 _**Result**:
 <br>
