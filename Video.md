@@ -4,7 +4,10 @@ A clean elastic server is assumed and lower case spelling is required. Upon succ
 
 ### HOW TO CHECK OFFLINE BEHAVIOR
 
-## Requirements: You need to have two RESTclients opened. Both are on the 'POST' option <br>
+## Requirements: <br>
+Clean Server: <br>
+TO RESET
+You need to have two RESTclients opened. Both are on the 'POST' option <br>
 First RESTclient has the URL with http://cmput301.softwareprocess.es:8080/cmput301w17t10/moodevent/_search <br>
 <br>
 Text Body should have the query: <br> <br>
