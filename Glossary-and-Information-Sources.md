@@ -1,4 +1,4 @@
-#Glossary and Information Sources
+# Glossary and Information Sources
 
 |Term| Definition |
 | :------------- |:-------------|
