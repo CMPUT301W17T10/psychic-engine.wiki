@@ -1,4 +1,4 @@
-###Login
+### Login
 
 ![login](http://i.imgur.com/ItB7krO.png)
 
@@ -6,8 +6,8 @@ This is the login screen when the user launches the application.  To authenticat
 
 ![loginError](http://i.imgur.com/UPAFxhT.png)
 
-###Users Feed
-####Users Feed Chart View 
+### Users Feed
+#### Users Feed Chart View 
 
 ![UsersFeedChartView](http://i.imgur.com/tgTZUNC.png)
 
@@ -22,11 +22,11 @@ User is presented with this view when they log in.  This view represents the act
 * forward or reverse chronological order (there will be advanced search menu for this)
 * by default moods are shown in reverse chronological order and all moods are displayed 
 
-####Users Feed List View
+#### Users Feed List View
 
 ![FeedListView](http://i.imgur.com/aKj0e0r.png)
 
-####Users Feed Map View
+#### Users Feed Map View
 
 ![FeedMapView](http://i.imgur.com/oUYYmQn.png)
 
@@ -34,21 +34,21 @@ There are two icons inside the map view in the bottom right corner.  Toggling th
 
 ![FeedMapViewIcons](http://i.imgur.com/TDgtnYP.png)
 
-####Dialog box
+#### Dialog box
 
 ![DialogBox](http://i.imgur.com/fzrBZoU.png)
 
 The dialog box containing the mood info appears whenever a user taps on a mood in the chart or list views of the news feed or profile page.  
 
-###Followings Profile
+### Followings Profile
 
-####Recent tab
+#### Recent tab
 
 ![FollowingsProfile](http://i.imgur.com/4C2KHxA.png)
 
 This is a profile of one of the people the user is following.  The Recent tab displays the most recently posted mood. The [History tab](#history-tab) displays the persons mood history and includes a search feature.  The [Summary tab](#summary-tab) contain summary statistics about the users mood.  
 
-####History tab
+#### History tab
 
 ![FollowingGridView](http://i.imgur.com/ekN7Dpz.png)
 ![FollowingListView](http://i.imgur.com/ioPLyGj.png)
@@ -56,16 +56,16 @@ This is a profile of one of the people the user is following.  The Recent tab di
 
 The History tab displays a record of all of the users moods.  The records can be viewed in grid or list view by pressing on the icons in the top left.  Additionally, displayed moods can be filtered using the search function.  The map icon allows the user to view moods that have geolocation information.  Likewise, the user can use the search feature to filter moods.  Toggling the dialog icon on at the bottom right will display info about moods on the map. 
 
-####Summary tab
+#### Summary tab
 
 ![SummaryCalendarView](http://i.imgur.com/cu5oKL5.png)
 ![SummaryLineGraphView](http://i.imgur.com/F2l6J5I.png)
 
 The Summary tab displays statistical information about the users mood over a specified time range.  
 
-###Mood View
+### Mood View
 
-####Current viewed Mood
+#### Current viewed Mood
 
 ![CurrentViewedMood](http://i.imgur.com/Eu8UQeV.png)
 
@@ -79,22 +79,22 @@ The mood view contains information about a single mood.  Each mood has a distinc
 
 Swiping left changes the view to a [previous mood](#previous-mood), belonging to the same person, and swiping right changes the view to the [next mood](#next-mood), that is more recent.  If the user is accessing the mood from the news feed, swiping down switches to previous moods in the feed, and swiping up switches to next moods in the feed.  Tapping on the username changes the view to the [followings profile](#followings-profile).  Tapping on the back icon at the bottom right returns the user to where the mood was initiated.  If the user swiped to another mood (current mood), the user is returned to the same initiator activity but the focus is on the current mood.  
 
-####Previous Mood
+#### Previous Mood
 
 ![PreviousMood](http://i.imgur.com/FwZvZ00.png)
-####Next Mood
+#### Next Mood
 
 ![NextMood](http://i.imgur.com/1C5a0to.png)
 
-###Users Profile
+### Users Profile
 
-####Recent tab
+#### Recent tab
 
 ![UsersProfile](http://i.imgur.com/hUnGA2u.png)
 
 In the users profile, the user can create a mood using the 'plus' icon or [edit moods](#edit-mood) and [delete moods](#delete-mood). 
 
-####History tab
+#### History tab
 
 ![UsersProfileGridView](http://i.imgur.com/2zhShjp.png)
 ![UsersProfileGridViewDelete](http://i.imgur.com/I9JT45n.png)
@@ -102,19 +102,19 @@ In the users profile, the user can create a mood using the 'plus' icon or [edit 
 
 The History tab displays information about all of the user's moods and the user can filter which moods to display using the search function.  Additionally, from the graph and list tabs, the users can select moods to edit and delete.  In the graph view, this is achieved by performing a long press on the desired mood, after which icons for edit and delete will appear.  Tapping the edit icon will open the [Edit Mood](#edit-mood) view and tapping the delete icon will trigger a dialog that confirms if the user is certain about deleting the mood.  If the mood is deleted, the mood is removed from the list of moods and the view is refreshed.  Tapping anywhere else hides the edit and delete icons again.  In the list views, there are edit and delete icons beside each mood item.      
 
-###Create Mood
+### Create Mood
 
 ![CreateMood](http://i.imgur.com/U2wxHdn.png)
 
 The Create Mood view allows the user to create new moods.  The new mood will be added to the user's list of moods and will show up in the [recent tab](#users-profile) of the users profile.  Exiting the Create Mood View brings the user back to the [recent tab](#users-profile). 
 
-###Edit Mood
+### Edit Mood
 
 ![EditMood](http://i.imgur.com/0AW93OY.png)
 
 The Edit Mood view allows users to edit moods.  Tapping the cancel button undoes any changes and tapping the save button saves the changes.  In either case, the user is returned to the view where they initiated the edit.  If the mood is edited, then changes are reflected in the users profile.  
 
-###Search
+### Search
 
 ![Search](http://i.imgur.com/CQEDNTG.png)
 
@@ -126,23 +126,23 @@ The Search view allows the user to search for other users to follow.  It is acce
 
 By requesting to follow the person, the user reveals their profile details to the person unless they cancel the request.
 
-###Manage Followers
+### Manage Followers
 
-####Following
+#### Following
 
 ![Following](http://i.imgur.com/7vEL08e.png)
 
-####Followers
+#### Followers
 
 ![Followers](http://i.imgur.com/WimRIMB.png)
 
-####Follow Requests
+#### Follow Requests
 
 ![FollowRequests](http://i.imgur.com/rSm5iPP.png)
 
 The Manage Followers view allows the user to keep track of the people they are following and their followers.  The delete icon on the right hand side of each person allows the user to remove the person from their following or follower list.  A dialog box will appear when it is tapped to confirm the users action.  In the Follow Request tab, the user can see a list of people who wish to follow them.  In each tab, the user can tap on the person in the list to see the persons profile.
 
-###Follow Notification
+### Follow Notification
 
 ![FollowNotification](http://i.imgur.com/uXZ8KMx.png)
 
